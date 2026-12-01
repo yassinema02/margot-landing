@@ -41,13 +41,20 @@ export interface ReferralState {
     latestReward: { kind: string; role: string; expiresAt: string | null } | null;
     quotas: { feature: string; remaining: number; limit: number; resetsAt: string | null }[];
   };
+  /** Gift received with a promo code, shown like a referral gift. */
+  promoGift: { code: string; expiresAt: string } | null;
 }
 
 export async function referralState(sb: SupabaseClient): Promise<ReferralState> {
   const { data, error } = await sb.rpc('get_referral_state');
   if (error) throw error;
   if (!data?.ok || !data.benefits || !Array.isArray(data.benefits.quotas)) throw new Error('STATE_UNAVAILABLE');
-  return data;
+  // The promo date is a display extra: its failure must not hide the hub.
+  const promo = await sb.rpc('my_promo_redemption');
+  if (promo.error) console.warn('[referral] promo gift unavailable');
+  const gift = promo.data;
+  const promoGift = gift && typeof gift.code === 'string' && typeof gift.expiresAt === 'string' ? { code: gift.code, expiresAt: gift.expiresAt } : null;
+  return { ...data, promoGift };
 }
 
 export async function finishInvitation(sb: SupabaseClient) {

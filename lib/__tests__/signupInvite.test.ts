@@ -7,7 +7,8 @@ describe('referral fallback after store installation', () => {
     expect(signupCode('ABCDEFG2')).toBe('ABCDEFG2');
     expect(signupCode('abcdefgh')).toBe('ABCDEFGH');
     for (const value of ['ABCDEF01', 'ABCDEFG22', ['ABCDEFG2'], undefined]) expect(signupCode(value)).toBeNull();
-    for (const text of Object.values(SIGNUP_COPY)) expect(text.detail).toMatch(/3/);
+    // The same page serves 3-day referral codes and longer promo codes.
+    for (const text of Object.values(SIGNUP_COPY)) expect(text.detail).not.toMatch(/\b(3|trois|three|tres)\b/i);
   });
   it('redacts both referral paths and the code attached to social links', () => {
     expect(redactInviteToken('https://www.margotwardrobe.com/r/ABCDEFG2')).toBe('https://www.margotwardrobe.com/r/:code');
