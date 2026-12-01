@@ -1,7 +1,7 @@
 export const WEB_REFERRAL = {
   fr: {
     title: 'Inviter un ami', join: 'Ton invitation Margot', intro: 'Ton ami reçoit trois jours de Premium quand il crée son compte et confirme son adresse. Tu reçois aussi trois jours, ou une recharge de tes quotas si tu es Premium.',
-    joinIntro: 'Crée ton compte Margot avec cette invitation. Tes trois jours de Premium commencent à l’inscription. Confirme ton adresse pour en profiter, puis connecte-toi dans l’app avec les mêmes identifiants.',
+    joinIntro: 'Crée ton compte Margot avec cette invitation. Ton cadeau Premium commence à l’inscription. Confirme ton adresse pour en profiter, puis connecte-toi dans l’app avec les mêmes identifiants.',
     email: 'Adresse e-mail du compte Margot', password: 'Mot de passe', signup: 'Créer mon compte', login: 'Me connecter', link: 'Recevoir un lien par e-mail',
     emailHelp: 'Compte Apple ou Google ? Utilise l’adresse liée à ton compte Margot, y compris ton adresse relais Apple.',
     inbox: 'Ouvre le lien reçu dans ce navigateur pour confirmer ton adresse. Vérifie aussi les indésirables.', resend: 'Renvoyer le lien',
@@ -16,7 +16,7 @@ export const WEB_REFERRAL = {
   },
   en: {
     title: 'Invite a friend', join: 'Your Margot invitation', intro: 'Your friend gets three days of Premium when they create their account and confirm their email. You get three days too, or a quota refill if you are Premium.',
-    joinIntro: 'Create your Margot account with this invitation. Your three Premium days start at signup. Confirm your email to use them, then sign in to the app with the same account.',
+    joinIntro: 'Create your Margot account with this invitation. Your Premium gift starts at signup. Confirm your email to use them, then sign in to the app with the same account.',
     email: 'Margot account email', password: 'Password', signup: 'Create my account', login: 'Sign in', link: 'Email me a sign-in link',
     emailHelp: 'Using Apple or Google? Enter the email linked to your Margot account, including your Apple relay address.',
     inbox: 'Open the email link in this browser to confirm your address. Check your spam folder too.', resend: 'Resend link',
@@ -31,7 +31,7 @@ export const WEB_REFERRAL = {
   },
   es: {
     title: 'Invitar a un amigo', join: 'Tu invitación a Margot', intro: 'Tu amigo recibe tres días de Premium al crear su cuenta y confirmar su correo. Tú recibes tres días o, si tienes Premium, una recarga de tus cuotas.',
-    joinIntro: 'Crea tu cuenta de Margot con esta invitación. Los tres días de Premium empiezan con el registro. Confirma tu correo para usarlos y entra en la app con la misma cuenta.',
+    joinIntro: 'Crea tu cuenta de Margot con esta invitación. Tu regalo Premium empieza con el registro. Confirma tu correo para usarlos y entra en la app con la misma cuenta.',
     email: 'Correo de tu cuenta de Margot', password: 'Contraseña', signup: 'Crear mi cuenta', login: 'Iniciar sesión', link: 'Recibir un enlace por correo',
     emailHelp: '¿Usas Apple o Google? Introduce el correo asociado a tu cuenta, incluida tu dirección de retransmisión de Apple.',
     inbox: 'Abre el enlace del correo en este navegador para confirmar tu dirección. Revisa también el correo no deseado.', resend: 'Reenviar enlace',

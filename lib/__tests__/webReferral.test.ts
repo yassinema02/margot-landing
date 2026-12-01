@@ -1,6 +1,7 @@
 import { describe, expect, it, vi } from 'vitest';
 import type { SupabaseClient } from '@supabase/supabase-js';
-import { emailLink, finishInvitation, REFERRAL_RETURN, registerInvite } from '../webReferral';
+import { emailLink, finishInvitation, REFERRAL_RETURN, referralState, registerInvite } from '../webReferral';
+import { WEB_REFERRAL } from '../webReferralCopy';
 
 function client(session: {user: {is_anonymous: boolean}} | null = null) {
   return {
@@ -55,5 +56,24 @@ describe('web referrals', () => {
     expect(sb.rpc).toHaveBeenCalledWith('complete_referral_signup', { p_token:null });
     sb.rpc.mockResolvedValue({ data: { ok:false, error:'EMAIL_UNVERIFIED' } });
     await expect(finishInvitation(asClient(sb))).rejects.toThrow('EMAIL_UNVERIFIED');
+  });
+  it('never promises a fixed duration to an invitee, whose code may be a longer promo code', () => {
+    for (const copy of Object.values(WEB_REFERRAL)) expect(copy.joinIntro).not.toMatch(/\b(3|trois|three|tres)\b/i);
+  });
+  it('adds the end of a promo gift to the hub state', async () => {
+    const sb = client();
+    sb.rpc.mockImplementation(async (name: string) => name === 'get_referral_state'
+      ? { data: { ok: true, code: null, benefits: { programOpen: false, premium: true, recharges: 0, latestReward: null, quotas: [] } } }
+      : { data: { code: 'CADEAU7J', expiresAt: '2026-12-08T20:00:00.000Z' } });
+    const state = await referralState(asClient(sb));
+    expect(sb.rpc).toHaveBeenCalledWith('my_promo_redemption');
+    expect(state.promoGift).toEqual({ code: 'CADEAU7J', expiresAt: '2026-12-08T20:00:00.000Z' });
+  });
+  it('keeps the hub when the promo lookup fails', async () => {
+    const sb = client();
+    sb.rpc.mockImplementation(async (name: string) => name === 'get_referral_state'
+      ? { data: { ok: true, code: null, benefits: { programOpen: false, premium: false, recharges: 0, latestReward: null, quotas: [] } } }
+      : { data: null, error: { message: 'unavailable' } });
+    expect((await referralState(asClient(sb))).promoGift).toBeNull();
   });
 });

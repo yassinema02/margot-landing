@@ -141,7 +141,8 @@ export function ReferralPortal({ origin, publicKey, locale, invitation, invalidI
   const benefits = state?.benefits;
   const link = state?.code && benefits?.programOpen ? REFERRAL_HOME + '?invitation=' + encodeURIComponent(state.code) : '';
   const latest = benefits?.latestReward;
-  const expire = latest?.kind === 'premium_time' && latest.expiresAt ? new Date(latest.expiresAt) : null;
+  const expire = latest?.kind === 'premium_time' && latest.expiresAt ? new Date(latest.expiresAt)
+    : state?.promoGift ? new Date(state.promoGift.expiresAt) : null;
   const affected = benefits?.quotas.filter(q => q.resetsAt && q.remaining < q.limit) ?? [];
   const quotaName = (feature: string) => QUOTA_NAMES[feature]?.[locale === 'fr' ? 0 : locale === 'en' ? 1 : 2] ?? feature;
   const date = (value: string) => new Date(value).toLocaleString(locale, {dateStyle:'medium', timeStyle:'short'});
