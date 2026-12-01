@@ -16,7 +16,7 @@ export const WEB_REFERRAL = {
   },
   en: {
     title: 'Invite a friend', join: 'Your Margot invitation', intro: 'Your friend gets three days of Premium when they create their account and confirm their email. You get three days too, or a quota refill if you are Premium.',
-    joinIntro: 'Create your Margot account with this invitation. Your Premium gift starts at signup. Confirm your email to use them, then sign in to the app with the same account.',
+    joinIntro: 'Create your Margot account with this invitation. Your Premium gift starts at signup. Confirm your email to use it, then sign in to the app with the same account.',
     email: 'Margot account email', password: 'Password', signup: 'Create my account', login: 'Sign in', link: 'Email me a sign-in link',
     emailHelp: 'Using Apple or Google? Enter the email linked to your Margot account, including your Apple relay address.',
     inbox: 'Open the email link in this browser to confirm your address. Check your spam folder too.', resend: 'Resend link',
@@ -31,7 +31,7 @@ export const WEB_REFERRAL = {
   },
   es: {
     title: 'Invitar a un amigo', join: 'Tu invitación a Margot', intro: 'Tu amigo recibe tres días de Premium al crear su cuenta y confirmar su correo. Tú recibes tres días o, si tienes Premium, una recarga de tus cuotas.',
-    joinIntro: 'Crea tu cuenta de Margot con esta invitación. Tu regalo Premium empieza con el registro. Confirma tu correo para usarlos y entra en la app con la misma cuenta.',
+    joinIntro: 'Crea tu cuenta de Margot con esta invitación. Tu regalo Premium empieza con el registro. Confirma tu correo para usarlo y entra en la app con la misma cuenta.',
     email: 'Correo de tu cuenta de Margot', password: 'Contraseña', signup: 'Crear mi cuenta', login: 'Iniciar sesión', link: 'Recibir un enlace por correo',
     emailHelp: '¿Usas Apple o Google? Introduce el correo asociado a tu cuenta, incluida tu dirección de retransmisión de Apple.',
     inbox: 'Abre el enlace del correo en este navegador para confirmar tu dirección. Revisa también el correo no deseado.', resend: 'Reenviar enlace',
