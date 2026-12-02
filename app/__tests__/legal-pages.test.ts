@@ -186,16 +186,29 @@ describe("delete-account page", () => {
 });
 
 it('selected avatar wording and dates match the reviewed public-link behavior in all four legal pages',()=>{
- for(const component of [ConfidentialitePage,ConditionsPage]) {
+ for(const [component,date] of [[ConfidentialitePage,'2 décembre 2026'],[ConditionsPage,'15 novembre 2026']] as const) {
   const text=page(component).html.replace(/&#x27;|&apos;/g,"'").replace(/<[^>]*>/g,' ').replace(/\s+/g,' ');
-  expect(text).toContain('15 novembre 2026');
+  expect(text).toContain(date);
   expect(text).toContain('Une tenue sur votre avatar apparaît uniquement si vous choisissez cet aperçu, le prévisualisez et le confirmez avant la publication du lien. Le lien ne montre jamais votre photo de profil.');
   expect(text).toContain('7 jours après la fin du vote');expect(text).toContain('retirer à tout moment');
  }
- for(const component of [PrivacyPage,TermsPage]) {
+ for(const [component,date] of [[PrivacyPage,'2 December 2026'],[TermsPage,'15 November 2026']] as const) {
   const text=page(component).html.replace(/<[^>]*>/g,' ').replace(/\s+/g,' ');
-  expect(text).toContain('15 November 2026');
+  expect(text).toContain(date);
   expect(text).toContain('An outfit on your avatar is shown only if you select that preview, view it and confirm it before publishing the link. The link never shows your profile photo.');
   expect(text).toContain('7 days after the vote ends');expect(text).toContain('remove it at any time');
  }
+});
+
+it('privacy pages say the rounded location is kept and only suggests adults nearby, never showing the city or distance',()=>{
+ const fr=page(ConfidentialitePage).html.replace(/&#x27;|&apos;/g,"'").replace(/<[^>]*>/g,' ').replace(/\s+/g,' ');
+ expect(fr).toContain('position arrondie à environ 10 km');
+ expect(fr).toContain('comptes publics de personnes majeures proches');
+ expect(fr).toContain('Votre ville et la distance ne sont jamais montrées.');
+ expect(fr).not.toContain("n'est pas conservée");
+ const en=page(PrivacyPage).html.replace(/&#x27;|&apos;/g,"'").replace(/<[^>]*>/g,' ').replace(/\s+/g,' ');
+ expect(en).toContain('a location rounded to about 10 km');
+ expect(en).toContain('public accounts of adults near you');
+ expect(en).toContain('Your city and the distance are never shown.');
+ expect(en).not.toContain('not stored');
 });
