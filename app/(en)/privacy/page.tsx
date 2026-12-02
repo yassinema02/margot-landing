@@ -9,7 +9,7 @@ export const metadata: Metadata = {
   robots: { index: true, follow: true },
 };
 
-const LAST_UPDATED = "15 November 2026";
+const LAST_UPDATED = "2 December 2026";
 
 export default function PrivacyPage() {
   return (
@@ -117,9 +117,11 @@ export default function PrivacyPage() {
                 synced to your account so event outfits and reminders can work across sessions.
               </Li>
               <Li>
-                <Strong>Location access</Strong> (iOS, optional): used to fetch local weather data
-                so outfit suggestions match the day's temperature. Location is processed in memory
-                and not stored.
+                <Strong>Approximate location</Strong> (optional): if you allow location access or
+                choose a city, we keep with your account a location rounded to about 10 km, or the
+                name of the city you chose. It is used for local weather, so outfit suggestions match
+                the day's temperature, and, if you have a social profile, for the nearby account
+                suggestions described in 2.4.
               </Li>
             </Ul>
           </Sub>
@@ -155,6 +157,12 @@ export default function PrivacyPage() {
               </Li>
               <Li>
                 <Strong>Connections:</Strong> follows, requests, friends and blocked accounts.
+              </Li>
+              <Li>
+                <Strong>Account suggestions:</Strong> if you are an adult, your approximate location
+                is used to suggest public accounts of adults near you and, if your profile is public,
+                to suggest you to them. Your city and the distance are never shown. You can stop being
+                suggested in the social settings ("Suggest me to people near me").
               </Li>
               <Li>
                 <Strong>Social content:</Strong> posted looks and reactions, messages and groups,

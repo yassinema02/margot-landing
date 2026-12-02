@@ -22,7 +22,7 @@ export const metadata: Metadata = {
   robots: { index: true, follow: true },
 };
 
-const LAST_UPDATED = "15 novembre 2026";
+const LAST_UPDATED = "2 décembre 2026";
 
 export default function ConfidentialitePage() {
   return (
@@ -139,10 +139,11 @@ export default function ConfidentialitePage() {
               fonctionnent d&apos;une session à l&apos;autre.
             </Li>
             <Li>
-              <Strong>Accès à la localisation</Strong> (iOS, facultatif) : utilisé pour
-              récupérer la météo locale afin que les suggestions de tenues correspondent à la
-              température du jour. La localisation est traitée en mémoire et n&apos;est pas
-              conservée.
+              <Strong>Position approximative</Strong> (facultative) : si vous autorisez la
+              localisation ou choisissez une ville, nous conservons avec votre compte une position
+              arrondie à environ 10 km, ou le nom de la ville choisie. Elle sert à la météo locale,
+              pour que les suggestions de tenues correspondent à la température du jour, et, si
+              vous avez un profil social, aux suggestions de comptes proches décrites en 2.4.
             </Li>
           </Ul>
         </Sub>
@@ -182,6 +183,13 @@ export default function ConfidentialitePage() {
             </Li>
             <Li>
               <Strong>Relations :</Strong> abonnements, demandes, amis et comptes bloqués.
+            </Li>
+            <Li>
+              <Strong>Suggestions de comptes :</Strong> si vous êtes majeur, votre position
+              approximative sert à vous suggérer des comptes publics de personnes majeures proches
+              de chez vous et, si votre profil est public, à vous suggérer à elles. Votre ville et la
+              distance ne sont jamais montrées. Vous pouvez arrêter d&apos;être proposé dans les
+              réglages du social (« Me proposer aux gens près de chez moi »).
             </Li>
             <Li>
               <Strong>Contenus sociaux :</Strong> looks publiés et réactions, messages et groupes,
