@@ -58,11 +58,11 @@ describe("legal pages: social features", () => {
 
   it("privacy policies say who sees what, what a public link shows and its limits", () => {
     const en = section(page(PrivacyPage).html, "2.4 Social features");
-    for (const fact of [/private by default/, /initials/, /7 days after the vote ends/, /up to one hour/, /screenshot/, /technical cookie \(8 days\)/, /hashed fingerprint of the IP address/, /erased as soon as the decision is made/]) {
+    for (const fact of [/public by default/, /under 18/, /private by default/, /initials/, /7 days after the vote ends/, /up to one hour/, /screenshot/, /technical cookie \(8 days\)/, /hashed fingerprint of the IP address/, /erased as soon as the decision is made/]) {
       expect([fact.source, fact.test(en)]).toEqual([fact.source, true]);
     }
     const fr = section(page(ConfidentialitePage).html, "2.4 Fonctions sociales");
-    for (const fact of [/privé par défaut/, /initiales/, /7 jours après la fin du vote/, /jusqu'à une heure/, /capture d'écran/, /cookie technique \(8 jours\)/, /empreinte hachée de l'adresse IP/, /effacée dès la décision/]) {
+    for (const fact of [/public par défaut/, /moins de 18 ans/, /privé par défaut/, /initiales/, /7 jours après la fin du vote/, /jusqu'à une heure/, /capture d'écran/, /cookie technique \(8 jours\)/, /empreinte hachée de l'adresse IP/, /effacée dès la décision/]) {
       expect([fact.source, fact.test(fr)]).toEqual([fact.source, true]);
     }
     expect([en.match(FORBIDDEN_MARKS), en.match(FORBIDDEN_PROMISES)]).toEqual([null, null]);
@@ -186,13 +186,13 @@ describe("delete-account page", () => {
 });
 
 it('selected avatar wording and dates match the reviewed public-link behavior in all four legal pages',()=>{
- for(const [component,date] of [[ConfidentialitePage,'2 décembre 2026'],[ConditionsPage,'15 novembre 2026']] as const) {
+ for(const [component,date] of [[ConfidentialitePage,'4 décembre 2026'],[ConditionsPage,'15 novembre 2026']] as const) {
   const text=page(component).html.replace(/&#x27;|&apos;/g,"'").replace(/<[^>]*>/g,' ').replace(/\s+/g,' ');
   expect(text).toContain(date);
   expect(text).toContain('Une tenue sur votre avatar apparaît uniquement si vous choisissez cet aperçu, le prévisualisez et le confirmez avant la publication du lien. Le lien ne montre jamais votre photo de profil.');
   expect(text).toContain('7 jours après la fin du vote');expect(text).toContain('retirer à tout moment');
  }
- for(const [component,date] of [[PrivacyPage,'2 December 2026'],[TermsPage,'15 November 2026']] as const) {
+ for(const [component,date] of [[PrivacyPage,'4 December 2026'],[TermsPage,'15 November 2026']] as const) {
   const text=page(component).html.replace(/<[^>]*>/g,' ').replace(/\s+/g,' ');
   expect(text).toContain(date);
   expect(text).toContain('An outfit on your avatar is shown only if you select that preview, view it and confirm it before publishing the link. The link never shows your profile photo.');

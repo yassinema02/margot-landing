@@ -9,7 +9,7 @@ export const metadata: Metadata = {
   robots: { index: true, follow: true },
 };
 
-const LAST_UPDATED = "2 December 2026";
+const LAST_UPDATED = "4 December 2026";
 
 export default function PrivacyPage() {
   return (
@@ -175,9 +175,11 @@ export default function PrivacyPage() {
               </Li>
             </Ul>
             <P>
-              <Strong>Who sees what.</Strong> Your account is private by default: only the people
-              you accept see your closet and your looks. With a public account, every social member
-              can see your closet and the looks posted for everyone. Even with a private account,
+              <Strong>Who sees what.</Strong> Your account is public by default, unless you are under
+              18: then it is private by default. You choose when you create your profile and can
+              change it at any time in the settings. With a public account, every social member can
+              see your closet and the looks posted for everyone. With a private account, only the
+              people you accept see them. Even with a private account,
               your display name, username and bio stay visible to social members. Your profile photo is only shown to your friends;
               others see your initials. No one but you generates an image of your face, and a look
               shows your avatar only if you post it yourself. Your moodboard cut-outs stay visible

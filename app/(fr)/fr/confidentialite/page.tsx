@@ -22,7 +22,7 @@ export const metadata: Metadata = {
   robots: { index: true, follow: true },
 };
 
-const LAST_UPDATED = "2 décembre 2026";
+const LAST_UPDATED = "4 décembre 2026";
 
 export default function ConfidentialitePage() {
   return (
@@ -202,10 +202,11 @@ export default function ConfidentialitePage() {
             </Li>
           </Ul>
           <P>
-            <Strong>Qui voit quoi.</Strong> Votre compte est privé par défaut : seules les
-            personnes que vous acceptez voient votre dressing et vos looks. En compte public, tous
-            les membres du social peuvent voir votre dressing et les looks publiés pour tout le
-            monde. Même en compte privé, votre nom affiché, votre pseudo et votre bio restent
+            <Strong>Qui voit quoi.</Strong> Votre compte est public par défaut, sauf si vous avez
+            moins de 18 ans : il est alors privé par défaut. Vous choisissez en créant votre profil
+            et pouvez changer à tout moment dans les réglages. En compte public, tous les membres du
+            social peuvent voir votre dressing et les looks publiés pour tout le monde. En compte
+            privé, seules les personnes que vous acceptez les voient. Même en compte privé, votre nom affiché, votre pseudo et votre bio restent
             visibles par les membres du social.
             Votre photo de profil n&apos;est montrée qu&apos;à vos amis ; les autres voient vos
             initiales. Personne d&apos;autre que vous ne génère une image de votre visage, et un
