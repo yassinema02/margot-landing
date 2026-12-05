@@ -7,7 +7,7 @@ export function RelatedLinks({ title, links }: { title: string; links: RelatedLi
   if (!links.length) return null;
   return (
     <nav aria-label={title} className="mt-16 border-t border-warm2 pt-10">
-      <h2 className="font-display font-normal text-ink opsz-96 text-[clamp(22px,2.4vw,28px)] leading-[1.2] tracking-tight4 m-0 mb-6">{title}</h2>
+      <h2 className="font-display font-normal text-ink text-[clamp(22px,2.4vw,28px)] leading-[1.2] tracking-tight4 m-0 mb-6">{title}</h2>
       <ul className="grid gap-4 sm:grid-cols-2 list-none p-0 m-0">
         {links.map((l) => (
           <li key={l.href} className="rounded-2xl border border-warm2 bg-surface p-5">

@@ -11,7 +11,7 @@ import { createElement, type ReactElement } from "react";
 let requestHeaders = new Headers();
 vi.mock("next/headers", () => ({ headers: async () => requestHeaders }));
 // next/font only runs under the Next compiler.
-vi.mock("@/lib/fonts", () => ({ fraunces: { variable: "font-f" }, montserrat: { variable: "font-m" } }));
+vi.mock("@/lib/fonts", () => ({ adamina: { variable: "font-f" }, geist: { variable: "font-m" } }));
 
 const read = (path: string) => readFileSync(fileURLToPath(new URL(path, import.meta.url)), "utf8");
 const importsOf = (source: string) => Array.from(source.matchAll(/from\s+["']([^"']+)["']|import\s+["']([^"']+)["']/g), (m) => m[1] ?? m[2]);

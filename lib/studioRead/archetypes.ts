@@ -17,8 +17,8 @@ export const ARCHETYPES: Record<ArchetypeId, ArchetypeMeta> = {
   quiet_luxury: {
     label: { en: "Old Money", fr: "Old Money" },
     identity_line: {
-      en: "Understated wealth — the quality is in the cut, never the logo.",
-      fr: "Le luxe qui chuchote — la qualité est dans la coupe, jamais dans le logo.",
+      en: "Understated wealth: the quality is in the cut, never the logo.",
+      fr: "Le luxe qui chuchote : la qualité est dans la coupe, jamais dans le logo.",
     },
     palette_hexes: ["#C8B49A", "#EFE7D8", "#8A7D6B", "#3B3730"],
     one_liner: { en: "you don't shout. the cashmere does.", fr: "tu ne cries pas. le cachemire, si." },
@@ -35,8 +35,8 @@ export const ARCHETYPES: Record<ArchetypeId, ArchetypeMeta> = {
   minimalist: {
     label: { en: "Minimal", fr: "Minimal" },
     identity_line: {
-      en: "Less, but better — every piece earns its place.",
-      fr: "Moins, mais mieux — chaque pièce a gagné sa place.",
+      en: "Less, but better: every piece earns its place.",
+      fr: "Moins, mais mieux : chaque pièce a gagné sa place.",
     },
     palette_hexes: ["#F4F4F2", "#111111", "#BFBFBF", "#6E6E6E"],
     one_liner: { en: "nothing extra. nothing missing.", fr: "rien en trop. rien qui manque." },
@@ -52,8 +52,8 @@ export const ARCHETYPES: Record<ArchetypeId, ArchetypeMeta> = {
   bold_glam: {
     label: { en: "Glam", fr: "Glam" },
     identity_line: {
-      en: "Dressed to be seen — shine, drama, intention.",
-      fr: "Habillé·e pour être vu·e — éclat, drame, intention.",
+      en: "Dressed to be seen: shine, drama, intention.",
+      fr: "Habillé·e pour être vu·e : éclat, drame, intention.",
     },
     palette_hexes: ["#0E0E10", "#C9A24B", "#9B1B2E", "#D9D9D9"],
     one_liner: { en: "you walked in. they noticed.", fr: "tu entres. on remarque." },
@@ -69,8 +69,8 @@ export const ARCHETYPES: Record<ArchetypeId, ArchetypeMeta> = {
   boho: {
     label: { en: "Boho", fr: "Boho" },
     identity_line: {
-      en: "Earthy, layered, wandering — texture over polish.",
-      fr: "Terreux, superposé, vagabond — la texture avant le poli.",
+      en: "Earthy, layered, wandering: texture over polish.",
+      fr: "Terreux, superposé, vagabond : la texture avant le poli.",
     },
     palette_hexes: ["#C08457", "#8B9A6B", "#EFE3CE", "#9A5B3B"],
     one_liner: { en: "you dress like a long afternoon.", fr: "tu t'habilles comme un long après-midi." },
@@ -87,8 +87,8 @@ export const ARCHETYPES: Record<ArchetypeId, ArchetypeMeta> = {
   streetwear: {
     label: { en: "Street", fr: "Street" },
     identity_line: {
-      en: "Comfort with attitude — culture you can wear.",
-      fr: "Le confort avec de l'attitude — la culture qui se porte.",
+      en: "Comfort with attitude: culture you can wear.",
+      fr: "Le confort avec de l'attitude : la culture qui se porte.",
     },
     palette_hexes: ["#1A1A1A", "#4A4A4A", "#E0532E", "#5A6650"],
     one_liner: { en: "the street raised you. it shows.", fr: "la rue t'habite. ça se voit." },
@@ -105,8 +105,8 @@ export const ARCHETYPES: Record<ArchetypeId, ArchetypeMeta> = {
   dark_academia: {
     label: { en: "Dark Academia", fr: "Dark Academia" },
     identity_line: {
-      en: "Bookish, moody, tailored — old libraries and autumn.",
-      fr: "Studieux, sombre, taillé — vieilles bibliothèques et automne.",
+      en: "Bookish, moody, tailored: old libraries and autumn.",
+      fr: "Studieux, sombre, taillé : vieilles bibliothèques et automne.",
     },
     palette_hexes: ["#5E4B3A", "#2F3A2F", "#EAE2CF", "#5A2A2A"],
     one_liner: { en: "you read like a closing library.", fr: "tu lis comme une bibliothèque qui ferme." },
@@ -123,8 +123,8 @@ export const ARCHETYPES: Record<ArchetypeId, ArchetypeMeta> = {
   romantic: {
     label: { en: "Romantic", fr: "Romantique" },
     identity_line: {
-      en: "Soft, feminine, tender — lace, florals, flou.",
-      fr: "Doux, tendre, féminin — dentelle, fleurs, flou.",
+      en: "Soft, feminine, tender: lace, florals, flou.",
+      fr: "Doux, tendre, féminin : dentelle, fleurs, flou.",
     },
     palette_hexes: ["#F3D9DD", "#FBF1E6", "#D9C6E0", "#C98BA0"],
     one_liner: { en: "soft, and not the least bit fragile.", fr: "tout en douceur. rien de fragile." },
@@ -140,8 +140,8 @@ export const ARCHETYPES: Record<ArchetypeId, ArchetypeMeta> = {
   edgy: {
     label: { en: "Edgy", fr: "Edgy" },
     identity_line: {
-      en: "Sharp, rebellious, a little dangerous — leather and contrast.",
-      fr: "Tranchant, rebelle, un soupçon de danger — cuir et contraste.",
+      en: "Sharp, rebellious, a little dangerous: leather and contrast.",
+      fr: "Tranchant, rebelle, un soupçon de danger : cuir et contraste.",
     },
     palette_hexes: ["#0B0B0B", "#2A2A2E", "#B9B9C0", "#6E1414"],
     one_liner: { en: "all black. entirely on purpose.", fr: "tout en noir. complètement exprès." },

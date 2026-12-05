@@ -27,10 +27,10 @@ const LAST_UPDATED = "4 décembre 2026";
 export default function ConfidentialitePage() {
   return (
     <LegalMain>
-      <BackLink href="/fr" label="← Retour à Margot" />
+      <BackLink href="/fr" label="Retour à Margot" />
 
       <header className="mt-8 mb-12">
-        <h1 className="font-display font-normal text-ink opsz-144 m-0 text-[clamp(36px,5vw,60px)] leading-[1.05] tracking-tight2">
+        <h1 className="font-display font-normal text-ink m-0 text-[clamp(36px,5vw,60px)] leading-[1.05] tracking-tight2">
           Politique de <em>confidentialité</em>
         </h1>
         <p className="mt-3 font-sans text-[13px] text-ink3 tracking-tight7">

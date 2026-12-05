@@ -1,25 +1,24 @@
-Margot — brand palette
+Margot, brand palette
 
 Background
-  Cream            #ECEAE5    primary canvas
-  Surface          #F6F4EF    cards, secondary surfaces
-  Warm divider     #CECABF    hairlines, borders
+  White            #FFFFFF    primary canvas
+  Surface          #F3F3F3    cards, secondary surfaces
+  Divider          #DEDEDE    hairlines, borders
 
 Type
-  Ink              #2D3A33    primary text, the dark green-charcoal
-  Ink subtle       #4D5852    secondary body
-  Ink muted        #5C6660    captions, eyebrows
+  Ink              #232326    primary text, near black
+  Ink subtle       #525258    secondary body
+  Ink muted        #606064    captions, eyebrows
 
-Accent
-  Peach            #A84A2D    the period in "Margot.", small-caps eyebrows
-  Sage             #5F7560    occasional warm accent
-  Rust             #A0421F    deeper alternative to peach
+Brand
+  Burgundy         #8C3040    the only brand colour: the period in "Margot.", what is chosen
+  Burgundy soft    #F6EBEE    tinted backgrounds
 
 Typefaces
-  Display          Fraunces (variable, opsz axis; italic carries emphasis)
-  Body             Inter Tight (400–700)
+  Display          Adamina 400 (titles, always upright)
+  Body             Geist 400 and 500
 
 Notes
-  The peach period after "Margot" is non-negotiable brand detail.
-  Italic Fraunces is for warmth and emphasis; regular Fraunces is for body of headlines.
-  Never use Fraunces upright for small caps (use Inter Tight 600 instead).
+  The burgundy period after "Margot" is non-negotiable brand detail.
+  Burgundy is the only colour. No green, no second accent.
+  Sentence case everywhere, including eyebrows and buttons.

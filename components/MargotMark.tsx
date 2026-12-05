@@ -15,7 +15,7 @@ export function MargotMark({
 }) {
   return (
     <span
-      className={`font-display italic font-normal opsz-96 ${color ? "" : "text-ink"} ${className ?? ""}`}
+      className={`font-display italic font-normal ${color ? "" : "text-ink"} ${className ?? ""}`}
       style={{ fontSize, letterSpacing: "-0.02em", lineHeight: 1, ...(color ? { color } : {}) }}
     >
       Margot

@@ -77,9 +77,9 @@ export default async function DownloadPage({ searchParams }: { searchParams: Sea
   // Both stores are always visible; the detected platform's button comes
   // first with the filled style so there is still one obvious tap.
   const primaryClass =
-    "rounded-full bg-[#2B2620] px-6 py-4 text-base font-medium text-[#F5F0E8]";
+    "rounded-full bg-ink px-6 py-4 text-base text-white";
   const secondaryClass =
-    "rounded-full border border-[#2B2620]/30 px-6 py-4 text-base font-medium text-[#2B2620]";
+    "rounded-full bg-surface px-6 py-4 text-base text-ink";
 
   const appStoreButton = (
     <a
@@ -103,7 +103,7 @@ export default async function DownloadPage({ searchParams }: { searchParams: Sea
   );
 
   return (
-    <main className="flex min-h-screen flex-col items-center justify-center bg-[#F5F0E8] px-6 text-center">
+    <main className="flex min-h-screen flex-col items-center justify-center bg-bg px-6 text-center">
       <Image
         src="/download-icon.png"
         alt="Margot"
@@ -113,8 +113,8 @@ export default async function DownloadPage({ searchParams }: { searchParams: Sea
         className="rounded-[22px] shadow-md"
       />
 
-      <h1 className="mt-6 font-serif text-3xl text-[#2B2620]">{t.title}</h1>
-      <p className="mt-2 max-w-xs text-sm text-[#6F6459]">{t.subtitle}</p>
+      <h1 className="mt-6 font-display text-3xl text-ink">{t.title}</h1>
+      <p className="mt-2 max-w-xs text-sm text-ink3">{t.subtitle}</p>
 
       <div className="mt-8 flex w-full max-w-xs flex-col gap-3">
         {isAndroid ? (
@@ -132,13 +132,13 @@ export default async function DownloadPage({ searchParams }: { searchParams: Sea
 
       {isInApp && (
         <div className="mt-10 w-full max-w-xs text-left">
-          <p className="text-xs font-semibold uppercase tracking-wide text-[#6F6459]">
+          <p className="text-xs font-semibold text-ink3">
             {t.notWorking}
           </p>
           <ol className="mt-3 space-y-2">
             {t.steps.map((step, index) => (
-              <li key={step} className="flex items-start gap-3 text-sm text-[#2B2620]">
-                <span className="flex h-5 w-5 flex-none items-center justify-center rounded-full bg-[#2B2620]/10 text-xs text-[#2B2620]">
+              <li key={step} className="flex items-start gap-3 text-sm text-ink">
+                <span className="flex h-5 w-5 flex-none items-center justify-center rounded-full bg-surface text-xs text-ink">
                   {index + 1}
                 </span>
                 {step}

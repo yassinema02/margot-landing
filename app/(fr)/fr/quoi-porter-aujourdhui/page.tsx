@@ -213,10 +213,10 @@ export default function QuoiPorterAujourdhuiPage() {
     <main className="bg-bg text-ink min-h-screen px-6 py-[clamp(48px,7vw,96px)]">
       <article className="max-w-[760px] mx-auto">
         <header className="mb-10">
-          <div className="font-sans text-[11px] font-semibold tracking-wider2 uppercase text-peach mb-4">
+          <div className="font-sans text-[12px] font-medium text-ink3 mb-4">
             Tenue du jour · Méthode
           </div>
-          <h1 className="font-display font-normal text-ink opsz-144 m-0 text-[clamp(34px,4.6vw,56px)] leading-[1.05] tracking-tight2 [text-wrap:balance]">
+          <h1 className="font-display font-normal text-ink m-0 text-[clamp(34px,4.6vw,56px)] leading-[1.05] tracking-tight2 [text-wrap:balance]">
             Quoi porter aujourd'hui ? La méthode en 3 questions <em>(et l'appli qui y répond chaque matin)</em>
           </h1>
           <Byline lang="fr" published={PUBLISHED} updated={UPDATED} />
@@ -234,7 +234,7 @@ export default function QuoiPorterAujourdhuiPage() {
           <ol className="list-none p-0 m-0 max-w-[640px] space-y-8">
             {STEPS.map((s, i) => (
               <li key={s.name} id={`etape-${i + 1}`} className="grid grid-cols-[auto_1fr] gap-x-4">
-                <span className="font-display italic text-peach opsz-96 text-[28px] leading-none pt-1">
+                <span className="font-display italic text-peach text-[28px] leading-none pt-1">
                   {i + 1}
                 </span>
                 <div>
@@ -350,10 +350,10 @@ export default function QuoiPorterAujourdhuiPage() {
         </Section>
 
         <aside className="mt-16 rounded-3xl border border-warm2 bg-surface px-[clamp(24px,4vw,40px)] py-[clamp(28px,4vw,40px)] flex flex-col items-center text-center">
-          <div className="font-sans text-[11px] font-semibold tracking-wider2 uppercase text-peach mb-3">
+          <div className="font-sans text-[12px] font-medium text-ink3 mb-3">
             La tenue du jour, chaque matin
           </div>
-          <p className="font-display italic text-ink opsz-96 text-[clamp(18px,2vw,22px)] leading-[1.4] tracking-tight5 max-w-[460px] mx-auto m-0 mb-5 [text-wrap:pretty]">
+          <p className="font-display italic text-ink text-[clamp(18px,2vw,22px)] leading-[1.4] tracking-tight5 max-w-[460px] mx-auto m-0 mb-5 [text-wrap:pretty]">
             Margot est gratuite sur l'App Store et Google Play. Photographie cinq pièces ce soir, elle t'habille demain matin.
           </p>
           <div className="flex flex-col sm:flex-row items-center gap-3">
@@ -394,7 +394,7 @@ export default function QuoiPorterAujourdhuiPage() {
 function Section({ title, children }: { title: string; children: React.ReactNode }) {
   return (
     <section className="mb-10">
-      <h2 className="font-display font-normal text-ink opsz-96 text-[clamp(22px,2.4vw,28px)] leading-[1.2] tracking-tight4 mt-10 mb-4 [text-wrap:balance]">
+      <h2 className="font-display font-normal text-ink text-[clamp(22px,2.4vw,28px)] leading-[1.2] tracking-tight4 mt-10 mb-4 [text-wrap:balance]">
         {title}
       </h2>
       {children}
@@ -430,7 +430,7 @@ function Strong({ children }: { children: React.ReactNode }) {
 
 function Th({ children }: { children: React.ReactNode }) {
   return (
-    <th className="py-3 pr-4 font-sans text-[11px] font-semibold tracking-wider2 uppercase text-ink3">
+    <th className="py-3 pr-4 font-sans text-[12px] font-medium text-ink3">
       {children}
     </th>
   );

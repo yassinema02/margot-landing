@@ -32,11 +32,11 @@ export const metadata: Metadata = {
 export default function StudioReadPage() {
   return (
     <main className="min-h-screen bg-bg">
-      <nav className="flex items-center justify-between border-b px-6 py-4 sm:px-14" style={{ borderColor: "#E0DDD6" }}>
+      <nav className="flex items-center justify-between border-b px-6 py-4 sm:px-14" style={{ borderColor: "#E0E0E0" }}>
         <Link href="/" className="no-underline">
           <MargotMark fontSize={24} />
         </Link>
-        <Link href="/" className="flex h-[42px] items-center rounded-full border px-5 font-sans text-sm font-semibold text-ink no-underline transition-colors hover:bg-surface" style={{ borderColor: "#CFCBC3" }}>
+        <Link href="/" className="flex h-[42px] items-center rounded-full bg-surface px-5 font-sans text-sm font-semibold text-ink no-underline transition-colors hover:bg-ink5">
           {t.bridgeBtn}
         </Link>
       </nav>

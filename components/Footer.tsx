@@ -37,7 +37,7 @@ export function Footer({ lang }: { lang: HomeLocale }) {
   ];
   return <footer className={styles.footer}>
     <div className={styles.footerTop}>
-      <div><Link href={home} className={styles.footerWordmark}>Margot.</Link><p>{fr ? "De nouvelles idées pour tes vêtements." : "New possibilities for your clothes."}</p></div>
+      <div><Link href={home} className={styles.footerWordmark}>Margot<span>.</span></Link><p>{fr ? "De nouvelles idées pour tes vêtements." : "New possibilities for your clothes."}</p></div>
       {groups.map(group => <nav key={group.title} aria-label={group.title}><h2>{group.title}</h2>{group.links.map(link => <a href={link.href} key={link.href}>{link.label}</a>)}</nav>)}
     </div>
     <div className={styles.footerBottom}>
