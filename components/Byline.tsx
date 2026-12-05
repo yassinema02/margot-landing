@@ -32,7 +32,7 @@ export function Byline({ lang, published, updated, updatedLabel = "updated", rea
   const t = COPY[lang];
   const showUpdated = updated && updated !== published;
   return (
-    <p className="mt-5 font-sans text-[12px] tracking-wider2 uppercase text-ink3 [text-wrap:pretty]">
+    <p className="mt-5 font-sans text-[12px] text-ink3 [text-wrap:pretty]">
       {t.by}{" "}
       <Link href={AUTHOR.url} className="text-ink no-underline border-b border-peach/60 hover:border-peach">
         {AUTHOR.name}

@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { Icon } from "@/components/Icon";
 
 export const metadata: Metadata = {
   title: "Terms of Service · Margot",
@@ -17,13 +18,14 @@ export default function TermsPage() {
       <article className="max-w-[760px] mx-auto">
         <Link
           href="/"
-          className="font-sans text-[12px] font-medium tracking-tight7 text-ink3 hover:text-ink no-underline"
+          className="inline-flex items-center gap-1.5 font-sans text-[12px] font-medium text-ink3 hover:text-ink no-underline"
         >
-          ← Back to Margot
+          <Icon name="ArrowLeft" size={14} />
+          Back to Margot
         </Link>
 
         <header className="mt-8 mb-12">
-          <h1 className="font-display font-normal text-ink opsz-144 m-0 text-[clamp(36px,5vw,60px)] leading-[1.05] tracking-tight2">
+          <h1 className="font-display font-normal text-ink m-0 text-[clamp(36px,5vw,60px)] leading-[1.05] tracking-tight2">
             Terms of <em>Service</em>
           </h1>
           <p className="mt-3 font-sans text-[13px] text-ink3 tracking-tight7">
@@ -390,7 +392,7 @@ function Section({ title, children }: { title?: string; children: React.ReactNod
   return (
     <section className="mt-8 mb-6">
       {title && (
-        <h2 className="font-display font-normal text-ink opsz-96 text-[22px] leading-[1.2] tracking-tight5 mb-3">
+        <h2 className="font-display font-normal text-ink text-[22px] leading-[1.2] tracking-tight5 mb-3">
           {title}
         </h2>
       )}
@@ -402,7 +404,7 @@ function Section({ title, children }: { title?: string; children: React.ReactNod
 function Sub({ title, children }: { title: string; children: React.ReactNode }) {
   return (
     <div className="mt-5 mb-3">
-      <h3 className="font-display italic text-ink2 opsz-96 text-[16px] leading-[1.3] tracking-tight5 mb-2">
+      <h3 className="font-display italic text-ink2 text-[16px] leading-[1.3] tracking-tight5 mb-2">
         {title}
       </h3>
       {children}

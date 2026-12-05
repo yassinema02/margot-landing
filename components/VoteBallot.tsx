@@ -131,7 +131,7 @@ export function VoteBallot({snapshot,myChoice,locale}:{snapshot:PublicVoteSnapsh
        <figcaption className="mt-1 break-words text-xs text-ink2"><bdi>{piece.name||piece.category||c.piece}</bdi>{avatar && !visual.renderedOrdinals.includes(index+1) && <span className="mt-1 block">{c.notShown}</span>}</figcaption>
       </figure>)}
      </div>
-     {state!=='closed' ? <button type="button" aria-describedby="vote-privacy vote-status" aria-pressed={choice===option.choice} disabled={state==='submitting'} onClick={()=>void submit(option.choice)} className={`${BUTTON} mt-4 w-full text-surface disabled:opacity-50`} style={{background:choice===option.choice?'#7D3048':'#232326'}}>{option.choice==='a'?c.voteA:c.voteB}</button> : choice===option.choice ? <p className="mt-3 text-sm">{c.voted} {choice.toUpperCase()}</p> : null}
+     {state!=='closed' ? <button type="button" aria-describedby="vote-privacy vote-status" aria-pressed={choice===option.choice} disabled={state==='submitting'} onClick={()=>void submit(option.choice)} className={`${BUTTON} mt-4 w-full text-surface disabled:opacity-50`} style={{background:choice===option.choice?'#8C3040':'#232326'}}>{option.choice==='a'?c.voteA:c.voteB}</button> : choice===option.choice ? <p className="mt-3 text-sm">{c.voted} {choice.toUpperCase()}</p> : null}
     </section>;
    })}
   </div>

@@ -4,6 +4,7 @@ import { useRef, useState, type ChangeEvent } from "react";
 import { usePostHog } from "posthog-js/react";
 import { ResultCard } from "./ResultCard";
 import { MargotSVG } from "@/components/MargotSVG";
+import { Icon } from "@/components/Icon";
 import { STUDIO_READ_COPY } from "@/lib/studioRead/copy";
 import { MARGOT } from "@/lib/studioRead/brand";
 import type { Locale, StudioReadResult } from "@/lib/studioRead/types";
@@ -139,22 +140,22 @@ export function StudioReadClient({ locale }: { locale: Locale }) {
       {fileInput}
       {/* left — pitch + CTA */}
       <div className="flex w-full max-w-[480px] flex-col gap-6 lg:flex-1">
-        <span className="text-xs font-semibold uppercase tracking-[0.18em]" style={{ color: MARGOT.textMuted }}>{c.eyebrow}</span>
-        <h1 className="font-display opsz-144 text-balance text-[44px] leading-[0.98] tracking-[-0.025em] text-ink sm:text-[60px] lg:text-[68px]">
+        <span className="text-xs font-semibold" style={{ color: MARGOT.textMuted }}>{c.eyebrow}</span>
+        <h1 className="font-display text-balance text-[44px] leading-[0.98] tracking-[-0.025em] text-ink sm:text-[60px] lg:text-[68px]">
           {c.post}<span style={{ color: MARGOT.beakRust }}>.</span>
         </h1>
         <p className="max-w-[420px] text-[17px] leading-relaxed sm:text-lg" style={{ color: MARGOT.textBody }}>{c.sub}</p>
         <div className="mt-1 flex items-center gap-4">
-          <button onClick={onSubmit} className="flex h-[58px] items-center justify-center gap-2.5 rounded-[14px] bg-ink px-[30px] font-sans text-[17px] font-semibold text-surface hover:bg-[#1F2A26] transition-colors">
+          <button onClick={onSubmit} className="flex h-[58px] items-center justify-center gap-2.5 rounded-full bg-ink px-[30px] font-sans text-[17px] font-semibold text-surface hover:opacity-85 transition-opacity">
             {c.readBtn}
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round"><path d="M5 12h14" /><path d="M13 6l6 6-6 6" /></svg>
+            <Icon name="ArrowRight" size={18} />
           </button>
         </div>
         <div className="mt-1.5 flex flex-wrap items-center gap-4">
           {c.reassure.map((item) => (
             <div key={item} className="flex items-center gap-1.5">
-              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke={MARGOT.sage} strokeWidth="2.3" strokeLinecap="round" strokeLinejoin="round"><path d="M20 6L9 17l-5-5" /></svg>
-              <span className="text-[13.5px] font-medium" style={{ color: "#6B746D" }}>{item}</span>
+              <Icon name="Check" size={15} color={MARGOT.sage} />
+              <span className="text-[13.5px] font-medium" style={{ color: "#606064" }}>{item}</span>
             </div>
           ))}
         </div>
@@ -165,7 +166,7 @@ export function StudioReadClient({ locale }: { locale: Locale }) {
       <div className="flex w-full max-w-[480px] flex-col gap-3.5 lg:flex-1">
         <button
           onClick={openPicker}
-          className="relative block w-full rounded-3xl border-[1.5px] border-dashed bg-white p-3.5 text-left transition-colors hover:border-[#B0B5B0]"
+          className="relative block w-full rounded-3xl border-[1.5px] border-dashed bg-white p-3.5 text-left transition-colors hover:border-[#A8A9AC]"
           style={{ borderColor: MARGOT.borderStrong, boxShadow: "0 2px 8px rgba(31,42,38,0.05)" }}
         >
           <div className="flex h-[300px] items-center justify-center overflow-hidden rounded-2xl sm:h-[404px]" style={{ background: MARGOT.cream }}>

@@ -16,7 +16,7 @@ export default function NotFound() {
     <RootShell lang="en">
       <main className="min-h-screen flex flex-col items-center justify-center px-6 text-center bg-bg text-ink">
         <Link href="/" className="no-underline mb-10">
-          <span className="font-display italic text-3xl tracking-tight3 opsz-96">
+          <span className="font-display italic text-3xl tracking-tight3">
             Margot<span className="text-peach not-italic">.</span>
           </span>
         </Link>
@@ -25,16 +25,16 @@ export default function NotFound() {
           Elle a peut-être été déplacée. Votre garde-robe, elle, est toujours là.
         </p>
         <p className="font-sans text-sm text-ink/50 max-w-md mb-10" lang="en">
-          This page doesn&apos;t exist — it may have moved. Your wardrobe is still here.
+          This page doesn&apos;t exist. It may have moved. Your wardrobe is still here.
         </p>
-        <nav className="flex flex-wrap gap-3 justify-center font-sans text-[12px] font-semibold tracking-wider2 uppercase">
+        <nav className="flex flex-wrap gap-3 justify-center font-sans text-[12px] font-semibold">
           <Link href="/fr" className="px-4 py-2 rounded-full bg-ink text-bg no-underline hover:opacity-85">
             Accueil (FR)
           </Link>
-          <Link href="/" className="px-4 py-2 rounded-full border border-ink text-ink no-underline hover:opacity-80">
+          <Link href="/" className="px-4 py-2 rounded-full bg-surface text-ink no-underline hover:opacity-80">
             Home (EN)
           </Link>
-          <Link href="/blog" className="px-4 py-2 rounded-full border border-ink text-ink no-underline hover:opacity-80">
+          <Link href="/blog" className="px-4 py-2 rounded-full bg-surface text-ink no-underline hover:opacity-80">
             Blog
           </Link>
         </nav>

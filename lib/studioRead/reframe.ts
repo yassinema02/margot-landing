@@ -12,12 +12,12 @@ const NEUTRAL_PALETTE = ["#EFE7D8", "#C8B49A", "#8A7D6B", "#3B3730"];
 
 const COPY = {
   unreadable: {
-    en: { why: "I can't see your outfit clearly yet — show me a full-length fit (a mirror selfie works). Then I'll read your style.", headline: "Show me your fit", margot: "i can't read what i can't see." },
-    fr: { why: "Je ne vois pas encore ta tenue — montre-moi un look en pied (un selfie miroir suffit). Ensuite je lis ton style.", headline: "Montre-moi ta tenue", margot: "je ne lis pas ce que je ne vois pas." },
+    en: { why: "I can't see your outfit clearly yet. Show me a full-length fit (a mirror selfie works). Then I'll read your style.", headline: "Show me your fit", margot: "i can't read what i can't see." },
+    fr: { why: "Je ne vois pas encore ta tenue. Montre-moi un look en pied (un selfie miroir suffit). Ensuite je lis ton style.", headline: "Montre-moi ta tenue", margot: "je ne lis pas ce que je ne vois pas." },
   },
   neutralHeadline: { en: "You read pared-back", fr: "Tu lis épuré" },
   nudge: {
-    en: "Upload your wardrobe in Margot to unlock your full archetype.",
+    en: "Upload your wardrobe in Margot to see your full archetype.",
     fr: "Charge ta garde-robe dans Margot pour révéler ton archétype complet.",
   },
 };
@@ -35,13 +35,13 @@ function sanitize(s: string | undefined, max = 400): string {
 
 function neutralIdentity(leanLabel: string, locale: Locale): string {
   return locale === "fr"
-    ? `Tu lis épuré — ta direction la plus proche, c'est ${leanLabel}.`
-    : `You lean pared-back — your closest direction is ${leanLabel}.`;
+    ? `Tu lis épuré : ta direction la plus proche, c'est ${leanLabel}.`
+    : `You lean pared-back: your closest direction is ${leanLabel}.`;
 }
 function neutralWhy(leanLabel: string, locale: Locale): string {
   return locale === "fr"
-    ? `Ta tenue est nette et discrète, sans parti pris marqué — et c'est un flex en soi. Ta tendance la plus proche, c'est ${leanLabel} : voilà par où l'assumer. ${COPY.nudge.fr}`
-    : `Your fit reads clean and low-key, with no loud point of view — and that's its own flex. Your closest lean is ${leanLabel} — here's how to own it. ${COPY.nudge.en}`;
+    ? `Ta tenue est nette et discrète, sans parti pris marqué, et c'est un flex en soi. Ta tendance la plus proche, c'est ${leanLabel} : voilà par où l'assumer. ${COPY.nudge.fr}`
+    : `Your fit reads clean and low-key, with no loud point of view, and that's its own flex. Your closest lean is ${leanLabel}: here's how to own it. ${COPY.nudge.en}`;
 }
 
 /**

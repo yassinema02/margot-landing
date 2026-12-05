@@ -7,7 +7,7 @@ import { ConsentProvider } from "@/components/analytics/ConsentProvider";
 import { ConsentBanner } from "@/components/analytics/ConsentBanner";
 import { MetaPixel } from "@/components/analytics/MetaPixel";
 import { ConversionTracker } from "@/components/analytics/ConversionTracker";
-import { fraunces, montserrat } from "@/lib/fonts";
+import { adamina, geist } from "@/lib/fonts";
 import "@/app/globals.css";
 
 // GA4 (Google Ads conversions + Search Console). Public Measurement ID, set in
@@ -23,7 +23,7 @@ const GA_ID = process.env.NEXT_PUBLIC_GA_ID;
  */
 export function RootShell({ lang, children }: { lang: "en" | "fr"; children: React.ReactNode }) {
   return (
-    <html lang={lang} className={`${fraunces.variable} ${montserrat.variable}`}>
+    <html lang={lang} className={`${adamina.variable} ${geist.variable}`}>
       <body className="font-sans bg-bg text-ink">
         {/* Consent Mode v2 — deny everything BEFORE gtag.js loads, so GA4 boots
             cookieless (modeled pings) until the visitor accepts. The banner then

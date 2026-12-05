@@ -1,27 +1,28 @@
-// Margot design-system tokens used by the Studio Read surfaces. These mirror
-// the locked Margot palette (moss plumage / cream+ash ground / rust beak).
+// Margot design-system tokens used by the Studio Read surfaces. Names are kept
+// for their callers; values mirror the app (apps/mobile/theme/tokens.ts):
+// neutral ink on white, burgundy as the only colour.
 // Kept as plain values so both client components and the next/og (Satori)
 // route can share them.
 
 export const MARGOT = {
-  moss: "#2D3A33",
-  mossDeep: "#1F2A26",
-  irid: "#2E4A40",
+  moss: "#232326",
+  mossDeep: "#0F1013",
+  irid: "#3A3A3F",
   white: "#FFFFFF",
-  cream: "#F6F4EF",
-  ash: "#ECEAE5",
-  warm: "#DDDAD3",
-  pageDesk: "#D9D6CE",
-  beakRust: "#B85133", // the single most identifying mark — the rust full stop
-  peach: "#D88A6A",
-  sage: "#5F7560",
-  rust: "#A0421F",
-  textBody: "#4A554E",
-  textMuted: "#8A938C",
-  textFaint: "#B4BAB4",
-  hairline: "#E0DDD6",
-  borderStrong: "#CFCBC3",
-  sageTint: "#E8EDE7",
+  cream: "#F3F3F3",
+  ash: "#F3F3F3",
+  warm: "#DEDEDE",
+  pageDesk: "#E0E0E0",
+  beakRust: "#8C3040", // burgundy, the brand's only colour
+  peach: "#8C3040",
+  sage: "#8C3040",
+  rust: "#8C3040",
+  textBody: "#525258",
+  textMuted: "#606064",
+  textFaint: "#A8A9AC",
+  hairline: "#E0E0E0",
+  borderStrong: "#A8A9AC",
+  sageTint: "#F6EBEE",
 } as const;
 
 function lum(hex: string): number {

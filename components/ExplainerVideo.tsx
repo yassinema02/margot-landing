@@ -2,6 +2,7 @@
 
 import { useEffect, useId, useRef, useState } from "react";
 import type { HomeLocale, HomeVideo } from "@/lib/home";
+import { Icon } from "./Icon";
 import styles from "./Landing.module.css";
 
 // Silent 15 s loop. Nothing is downloaded until it scrolls into view; it plays
@@ -53,9 +54,7 @@ export function ExplainerVideo({ lang, copy }: { lang: HomeLocale; copy: HomeVid
         <source src={`/video/margot-15s-${lang}.mp4`} type="video/mp4" />
       </video>
       <button type="button" className={styles.videoToggle} onClick={toggle} aria-label={playing ? copy.pause : copy.play}>
-        {playing
-          ? <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><rect x="3" y="2" width="3.5" height="12" rx="1" fill="currentColor" /><rect x="9.5" y="2" width="3.5" height="12" rx="1" fill="currentColor" /></svg>
-          : <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 2.5v11a.8.8 0 0 0 1.2.7l9-5.5a.8.8 0 0 0 0-1.4l-9-5.5A.8.8 0 0 0 4 2.5Z" fill="currentColor" /></svg>}
+        <Icon name={playing ? "Pause-fill" : "Play-fill"} size={16} />
       </button>
     </div>
     <figcaption className={styles.videoNote}>{copy.note}</figcaption>

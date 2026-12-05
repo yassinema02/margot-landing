@@ -9,13 +9,13 @@ export const mdxComponents = {
   h1: () => null, // page header renders its own H1
   h2: (props: ComponentProps<"h2">) => (
     <h2
-      className="font-display font-normal text-ink opsz-96 text-[clamp(24px,3vw,32px)] leading-[1.15] tracking-tight4 mt-12 mb-4 [text-wrap:balance]"
+      className="font-display font-normal text-ink text-[clamp(24px,3vw,32px)] leading-[1.15] tracking-tight4 mt-12 mb-4 [text-wrap:balance]"
       {...props}
     />
   ),
   h3: (props: ComponentProps<"h3">) => (
     <h3
-      className="font-sans text-[11px] font-semibold tracking-wider2 uppercase text-peach mt-10 mb-3"
+      className="font-sans text-[12px] font-medium text-ink3 mt-10 mb-3"
       {...props}
     />
   ),

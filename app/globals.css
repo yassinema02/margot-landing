@@ -3,16 +3,14 @@
 @tailwind utilities;
 
 html { scroll-behavior: smooth; }
-html, body { background: #ECEAE5; color: #2D3A33; -webkit-font-smoothing: antialiased; }
-::selection { background: #2D3A33; color: #F6F4EF; }
+html, body { background: #FFFFFF; color: #232326; -webkit-font-smoothing: antialiased; }
+::selection { background: #8C3040; color: #FFFFFF; }
 a:hover { opacity: 0.7; }
 
-/* Fraunces tuning — opsz axis for editorial display.
-   Apply with `font-display` + the matching `opsz-*` utility.
-   (SOFT axis was removed to shrink the woff2 payload; the corners are
-   marginally sharper but the LCP win is worth it on mobile.) */
-.opsz-96  { font-variation-settings: "opsz" 96; }
-.opsz-144 { font-variation-settings: "opsz" 144; }
+/* Like the app: Adamina titles stay upright (no synthetic italics), and emphasis
+   uses the app's medium weight (500), the heaviest Geist weight loaded. */
+.font-display, h1, h2, h3 { font-synthesis: none; }
+b, strong { font-weight: 500; }
 
 /* Margot's loading breathe — exactly 1.4s (--dur-pulse), no bounce. */
 @keyframes sr-pulse { 0%, 100% { opacity: .55; transform: scale(.95); } 50% { opacity: 1; transform: scale(1.05); } }
