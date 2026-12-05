@@ -87,7 +87,7 @@ export const HOME: Record<HomeLocale, HomeCopy> = {
     download: "Télécharger Margot",
     free: "Gratuite à télécharger. Premium en option.",
     stats: ["téléchargements", "vêtements ajoutés", "tenues composées"],
-    rank: "A été n° 2 en Lifestyle sur l’App Store en France.",
+    rank: "A été n° 2 en Style de vie sur l’App Store en France.",
     statsNote: "Téléchargements cumulés sur iPhone et Android. Vêtements et tenues : compteurs de l’application.",
     stepsTitle: "Un petit début. Plein de possibilités.",
     video: {
