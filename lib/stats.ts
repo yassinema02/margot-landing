@@ -31,11 +31,17 @@ export async function getLandingStats(): Promise<LiveStats | null> {
   }
 }
 
-// Total App Store + Google Play downloads, rounded down. The stores are not
-// reachable from the database, so this one is updated by hand (checked 2026-10-14).
-export const DOWNLOADS = 12000;
+// Total App Store + Google Play downloads. The stores are not reachable from the
+// database, so this one is updated by hand (confirmed by the founder 2026-12-05).
+// Shown as is, without "+".
+export const DOWNLOADS = 20000;
 
-// "25600" -> "25,600+" (en) / "25 600+" (fr, narrow no-break space).
+// "20000" -> "20,000" (en) / "20 000" (fr, narrow no-break space).
+export function formatCount(value: number, lang: "en" | "fr"): string {
+  return new Intl.NumberFormat(lang === "fr" ? "fr-FR" : "en-US").format(value);
+}
+
+// Live counters are floored, so they read as a minimum: "25600" -> "25 600+".
 export function formatStat(value: number, lang: "en" | "fr"): string {
-  return `${new Intl.NumberFormat(lang === "fr" ? "fr-FR" : "en-US").format(value)}+`;
+  return `${formatCount(value, lang)}+`;
 }

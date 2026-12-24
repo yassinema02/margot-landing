@@ -2,7 +2,7 @@ import { ImageResponse } from "next/og";
 import { getAllPostSlugs, getPostBySlug } from "@/lib/blog";
 import { loadFraunces } from "@/lib/og-fonts";
 
-export const alt = "Margot — the magpie's notes";
+export const alt = "Margot, the magpie's notes";
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
 

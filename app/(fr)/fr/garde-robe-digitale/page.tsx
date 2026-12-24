@@ -225,10 +225,10 @@ export default function GardeRobeDigitalePage() {
     <main className="bg-bg text-ink min-h-screen px-6 py-[clamp(48px,7vw,96px)]">
       <article className="max-w-[760px] mx-auto">
         <header className="mb-10">
-          <div className="font-sans text-[11px] font-semibold tracking-wider2 uppercase text-peach mb-4">
+          <div className="font-sans text-[12px] font-medium text-ink3 mb-4">
             Guide · Garde-robe digitale
           </div>
-          <h1 className="font-display font-normal text-ink opsz-144 m-0 text-[clamp(34px,4.6vw,56px)] leading-[1.05] tracking-tight2 [text-wrap:balance]">
+          <h1 className="font-display font-normal text-ink m-0 text-[clamp(34px,4.6vw,56px)] leading-[1.05] tracking-tight2 [text-wrap:balance]">
             Garde-robe digitale : le guide complet <em>(et comment la faire vivre au quotidien)</em>
           </h1>
           <p className="mt-6 font-sans text-[17px] leading-[1.6] text-ink2 tracking-tight7 max-w-[640px] [text-wrap:pretty]">
@@ -238,7 +238,7 @@ export default function GardeRobeDigitalePage() {
         </header>
 
         <div className="rounded-3xl border border-warm2 bg-surface px-[clamp(20px,3vw,32px)] py-[clamp(20px,3vw,28px)]">
-          <div className="font-sans text-[11px] font-semibold tracking-wider2 uppercase text-peach mb-3">
+          <div className="font-sans text-[12px] font-medium text-ink3 mb-3">
             En bref
           </div>
           <ul className="font-sans text-[15px] leading-[1.6] text-ink2 tracking-tight7 list-disc ml-5 space-y-2 m-0">
@@ -422,10 +422,10 @@ export default function GardeRobeDigitalePage() {
         </Section>
 
         <aside className="mt-16 rounded-3xl border border-warm2 bg-surface px-[clamp(24px,4vw,40px)] py-[clamp(28px,4vw,40px)] flex flex-col items-center text-center">
-          <div className="font-sans text-[11px] font-semibold tracking-wider2 uppercase text-peach mb-3">
+          <div className="font-sans text-[12px] font-medium text-ink3 mb-3">
             Essayer Margot
           </div>
-          <p className="font-display italic text-ink opsz-96 text-[clamp(18px,2vw,22px)] leading-[1.4] tracking-tight5 max-w-[460px] mx-auto m-0 mb-5 [text-wrap:pretty]">
+          <p className="font-display italic text-ink text-[clamp(18px,2vw,22px)] leading-[1.4] tracking-tight5 max-w-[460px] mx-auto m-0 mb-5 [text-wrap:pretty]">
             Margot est disponible, gratuitement, sur l'App Store et Google Play. Une tenue chaque matin, avec ce que tu as déjà.
           </p>
           <div className="flex flex-wrap items-center justify-center gap-3">
@@ -436,7 +436,7 @@ export default function GardeRobeDigitalePage() {
               rel="noopener noreferrer"
               aria-label="Télécharger Margot sur Google Play"
               data-cta="play-store"
-              className="inline-flex items-center rounded-xl border border-ink/30 px-5 py-3 font-sans text-[15px] font-semibold text-ink tracking-tight7 no-underline hover:bg-ink/5 transition-colors"
+              className="inline-flex items-center rounded-full bg-surface px-5 py-3 font-sans text-[15px] text-ink no-underline hover:bg-ink5 transition-colors"
             >
               Disponible sur Google Play
             </a>
@@ -467,7 +467,7 @@ export default function GardeRobeDigitalePage() {
 function Section({ title, children }: { title: string; children: React.ReactNode }) {
   return (
     <section className="mb-10">
-      <h2 className="font-display font-normal text-ink opsz-96 text-[clamp(22px,2.4vw,28px)] leading-[1.2] tracking-tight4 mt-10 mb-4 [text-wrap:balance]">
+      <h2 className="font-display font-normal text-ink text-[clamp(22px,2.4vw,28px)] leading-[1.2] tracking-tight4 mt-10 mb-4 [text-wrap:balance]">
         {title}
       </h2>
       {children}
@@ -511,7 +511,7 @@ function Strong({ children }: { children: React.ReactNode }) {
 
 function Th({ children }: { children: React.ReactNode }) {
   return (
-    <th className="py-3 pr-4 font-sans text-[11px] font-semibold tracking-wider2 uppercase text-ink3 align-bottom">
+    <th className="py-3 pr-4 font-sans text-[12px] font-medium text-ink3 align-bottom">
       {children}
     </th>
   );

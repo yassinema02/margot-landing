@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import Link from "next/link";
+import { Icon } from "@/components/Icon";
 import Markdown from "react-markdown";
 import remarkGfm from "remark-gfm";
 import { getAllPostSlugs, getPostBySlug } from "@/lib/blog";
@@ -181,13 +182,13 @@ export default async function BlogPostPage({
     <main className="bg-bg text-ink min-h-screen px-6 pt-[clamp(48px,7vw,88px)] pb-[clamp(48px,7vw,96px)]">
       <article className="max-w-[720px] mx-auto">
         <header className="mb-10">
-          <div className="font-sans text-[11px] font-semibold tracking-wider2 uppercase text-peach mb-4">
+          <div className="font-sans text-[12px] font-medium text-ink3 mb-4">
             From the magpie&apos;s notes
           </div>
-          <h1 className="font-display font-normal text-ink opsz-144 m-0 text-[clamp(40px,5.5vw,72px)] leading-[1.02] tracking-tight2 [text-wrap:balance]">
+          <h1 className="font-display font-normal text-ink m-0 text-[clamp(40px,5.5vw,72px)] leading-[1.02] tracking-tight2 [text-wrap:balance]">
             {f.title}
           </h1>
-          <p className="mt-5 font-display italic text-ink3 opsz-96 text-[clamp(16px,1.7vw,19px)] leading-[1.45] tracking-tight5 max-w-[600px] [text-wrap:pretty]">
+          <p className="mt-5 font-display italic text-ink3 text-[clamp(16px,1.7vw,19px)] leading-[1.45] tracking-tight5 max-w-[600px] [text-wrap:pretty]">
             {f.excerpt}
           </p>
           <Byline lang="en" published={f.date} updated={f.updated} readingTime={f.readingTime} />
@@ -203,7 +204,7 @@ export default async function BlogPostPage({
 
         {postFaq ? (
           <section className="mt-16">
-            <h2 className="font-display font-normal text-ink opsz-96 text-[clamp(22px,2.4vw,28px)] leading-[1.2] tracking-tight4 mb-6 [text-wrap:balance]">
+            <h2 className="font-display font-normal text-ink text-[clamp(22px,2.4vw,28px)] leading-[1.2] tracking-tight4 mb-6 [text-wrap:balance]">
               Questions, briefly.
             </h2>
             <dl className="space-y-6">
@@ -224,10 +225,10 @@ export default async function BlogPostPage({
         <RelatedLinks title="Keep reading" links={relatedForPost(f.slug)} />
 
         <aside className="mt-16 rounded-3xl border border-warm2 bg-surface px-[clamp(24px,4vw,40px)] py-[clamp(28px,4vw,40px)] flex flex-col items-center text-center">
-          <div className="font-sans text-[11px] font-semibold tracking-wider2 uppercase text-peach mb-3">
+          <div className="font-sans text-[12px] font-medium text-ink3 mb-3">
             Try Margot
           </div>
-          <p className="font-display italic text-ink opsz-96 text-[clamp(18px,2vw,22px)] leading-[1.4] tracking-tight5 max-w-[460px] mx-auto m-0 mb-5 [text-wrap:pretty]">
+          <p className="font-display italic text-ink text-[clamp(18px,2vw,22px)] leading-[1.4] tracking-tight5 max-w-[460px] mx-auto m-0 mb-5 [text-wrap:pretty]">
             Margot is free on the App Store and Google Play. An outfit ready every morning.
           </p>
           <AppStoreBadge lang="EN" size="lg" />
@@ -236,9 +237,10 @@ export default async function BlogPostPage({
         <div className="mt-12">
           <Link
             href="/blog"
-            className="font-sans text-[12px] font-medium tracking-tight7 text-ink3 hover:text-ink no-underline"
+            className="inline-flex items-center gap-1.5 font-sans text-[12px] font-medium text-ink3 hover:text-ink no-underline"
           >
-            ← All notes
+            <Icon name="ArrowLeft" size={14} />
+            All notes
           </Link>
         </div>
       </article>

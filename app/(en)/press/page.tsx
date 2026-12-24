@@ -1,10 +1,11 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { Icon } from "@/components/Icon";
 import { safeJson } from "@/lib/jsonld";
 
 const SITE_URL = "https://www.margotwardrobe.com";
 const URL = `${SITE_URL}/press`;
-const TITLE = "Margot press kit — brand assets and media contact";
+const TITLE = "Margot press kit: brand assets and media contact";
 const DESCRIPTION =
   "Press kit for Margot, the wardrobe app. Boilerplate at three lengths, founder bio, downloadable brand assets, founder soundbites, and contact for journalists.";
 const PRESS_EMAIL = "margot@margotwardrobe.com";
@@ -52,7 +53,7 @@ export default function PressPage() {
   const facts: [string, string][] = [
     ["Name", "Margot"],
     ["Tagline", "the magpie who reads your closet"],
-    ["What it is", "AI wardrobe app for daily outfit suggestions from clothes you already own"],
+    ["What it is", "Wardrobe app for daily outfit suggestions from clothes you already own"],
     ["Status", "Live on the App Store and Google Play"],
     ["Platform", "iOS and Android, both live"],
     ["Pricing", "Free tier + Premium at $14.99 / mo, $59.99 / yr or $8.99 / week on the US App Store · prices vary by country and store (€14.90 / €59.99 in France, £12.90 / £59.99 in the UK) · Family Sharing on iOS"],
@@ -68,19 +69,20 @@ export default function PressPage() {
       <article className="max-w-[760px] mx-auto">
         <Link
           href="/"
-          className="font-sans text-[12px] font-medium tracking-tight7 text-ink3 hover:text-ink no-underline"
+          className="inline-flex items-center gap-1.5 font-sans text-[12px] font-medium text-ink3 hover:text-ink no-underline"
         >
-          ← Back to Margot
+          <Icon name="ArrowLeft" size={14} />
+          Back to Margot
         </Link>
 
         <header className="mt-8 mb-12">
-          <div className="font-sans text-[11px] font-semibold tracking-wider2 uppercase text-peach mb-4">
+          <div className="font-sans text-[12px] font-medium text-ink3 mb-4">
             Press kit · For journalists, writers, editors
           </div>
-          <h1 className="font-display font-normal text-ink opsz-144 m-0 text-[clamp(40px,5.5vw,68px)] leading-[1.02] tracking-tight2 [text-wrap:balance]">
+          <h1 className="font-display font-normal text-ink m-0 text-[clamp(40px,5.5vw,68px)] leading-[1.02] tracking-tight2 [text-wrap:balance]">
             Press <em>kit</em>.
           </h1>
-          <p className="mt-5 font-display italic text-ink3 opsz-96 text-[clamp(16px,1.7vw,19px)] leading-[1.45] tracking-tight5 max-w-[620px] [text-wrap:pretty]">
+          <p className="mt-5 font-display italic text-ink3 text-[clamp(16px,1.7vw,19px)] leading-[1.45] tracking-tight5 max-w-[620px] [text-wrap:pretty]">
             Everything you need to write about Margot: boilerplate at three lengths, founder
             details, brand assets, and a way to reach us when you have questions.
           </p>
@@ -88,7 +90,7 @@ export default function PressPage() {
 
         <Section title="The short version">
           <P>
-            Margot is an AI wardrobe app that helps people get dressed from what they already own —
+            Margot is a wardrobe app that helps people get dressed from what they already own,
             not buy more. Each morning, Margot suggests one outfit based on the user's actual
             closet, the weather where they are and, for subscribers, the events in their calendar.
             She also tells users when <em>not</em> to buy something, by scoring how well a piece
@@ -107,7 +109,7 @@ export default function PressPage() {
           <dl className="grid grid-cols-[140px_1fr] gap-x-6 gap-y-3 max-w-[640px] mt-2">
             {facts.map(([k, v]) => (
               <div key={k} className="contents">
-                <dt className="font-sans text-[12px] font-semibold tracking-wider2 uppercase text-ink3 pt-1">
+                <dt className="font-sans text-[12px] font-semibold text-ink3 pt-1">
                   {k}
                 </dt>
                 <dd className="font-sans text-[15px] leading-[1.55] text-ink tracking-tight7 m-0 [text-wrap:pretty]">
@@ -120,7 +122,7 @@ export default function PressPage() {
 
         <Section title="Boilerplate · 50 words">
           <Quote>
-            Margot is an AI wardrobe app for people who already own enough clothes. She catalogues
+            Margot is a wardrobe app for people who already own enough clothes. She catalogues
             what you have, watches the weather (and your calendar, for subscribers), and suggests
             one outfit each morning. She also tells you when not to buy something, by scoring how
             well a piece works with what you already own.
@@ -129,7 +131,7 @@ export default function PressPage() {
 
         <Section title="Boilerplate · 150 words">
           <Quote>
-            Margot is the AI wardrobe app for people who want a quiet morning, not a social network
+            Margot is the wardrobe app for people who want a quiet morning, not a social network
             for their closet. Each morning, Margot suggests one outfit based on the user's actual
             wardrobe, the weather where they are and, for subscribers, the events in their
             calendar. She also tells users when <em>not</em> to buy something, by scoring how well a
@@ -145,7 +147,7 @@ export default function PressPage() {
 
         <Section title="Boilerplate · 300 words">
           <Quote>
-            <strong className="font-semibold text-ink">Margot</strong> is an AI wardrobe app for
+            <strong className="font-semibold text-ink">Margot</strong> is a wardrobe app for
             people who already own enough clothes. The premise is unfashionable in a category full
             of social feeds: most people don't need more pieces, they need a way to remember the
             ones they have.
@@ -169,8 +171,8 @@ export default function PressPage() {
             Founded by Yassine Benlahmr and now live on the App Store and Google Play, Margot is
             free to start, with a Premium tier at $14.99 per month, $59.99 per year or $8.99 per
             week on the US App Store, local prices elsewhere, and Family Sharing on iOS.
-            The brand voice is literary and restrained, the visual identity is editorial cream and
-            terracotta, and the brand mascot is a magpie — the bird who collects everything that
+            The brand voice is literary and restrained, the visual identity is white and burgundy,
+            and the brand mascot is a magpie: the bird who collects everything that
             shines and remembers where she put it.
           </Quote>
         </Section>
@@ -181,7 +183,7 @@ export default function PressPage() {
           <P>
             <Strong>Yassine Benlahmr</Strong> is the founder of Margot. His focus is quiet products
             that respect a user's morning. Margot started from his own frustration with wardrobe
-            apps that turned getting dressed into a social performance — and from the observation
+            apps that turned getting dressed into a social performance, and from the observation
             that nobody actually needs more clothes, they just need to remember the ones they have.
           </P>
           <P>
@@ -209,8 +211,8 @@ export default function PressPage() {
         <Section title="Brand assets">
           <P>
             All assets below are released for editorial use covering Margot. Please don't modify
-            colors, distort proportions, or place the mark on busy backgrounds — there's a reason
-            it lives on cream.
+            colors, distort proportions, or place the mark on busy backgrounds. It belongs on
+            white or light grey.
           </P>
 
           <div className="grid sm:grid-cols-2 gap-5 mt-6">
@@ -233,11 +235,11 @@ export default function PressPage() {
 
             <AssetCard
               title="Wordmark (SVG)"
-              note="Set in Fraunces italic. The period is always peach. Don't substitute another typeface."
+              note="Set in Adamina, like the app. The period is always burgundy. Don't substitute another typeface."
               href="/press/margot-wordmark.svg"
             >
-              <div className="font-display italic text-ink text-[40px] tracking-tightest leading-none">
-                Margot<span className="text-peach not-italic">.</span>
+              <div className="font-display text-ink text-[40px] tracking-tightest leading-none">
+                Margot<span className="text-peach">.</span>
               </div>
             </AssetCard>
 
@@ -252,22 +254,22 @@ export default function PressPage() {
 
             <AssetCard
               title="Brand palette"
-              note="Colors, type families, and rules-of-thumb. Plain text — easy to paste into a brief."
+              note="Colors, type families, and rules-of-thumb. Plain text, easy to paste into a brief."
               href="/press/brand-palette.txt"
             >
               <div className="flex gap-2 flex-wrap">
                 {[
-                  ["#ECEAE5", "Cream"],
-                  ["#2D3A33", "Ink"],
-                  ["#A84A2D", "Peach"],
-                  ["#5F7560", "Sage"],
+                  ["#FFFFFF", "White"],
+                  ["#F3F3F3", "Surface"],
+                  ["#232326", "Ink"],
+                  ["#8C3040", "Burgundy"],
                 ].map(([hex, label]) => (
                   <div key={hex} className="flex flex-col items-center">
                     <div
                       className="w-10 h-10 rounded-md border border-warm2"
                       style={{ background: hex }}
                     />
-                    <div className="mt-1 font-sans text-[10px] tracking-wider2 uppercase text-ink3">
+                    <div className="mt-1 font-sans text-[12px] text-ink3">
                       {label}
                     </div>
                   </div>
@@ -298,7 +300,7 @@ export default function PressPage() {
           </Soundbite>
           <Soundbite>
             "The hardest thing we built isn't the outfit suggestion. It's the part where Margot
-            tells you not to buy something — and means it."
+            tells you not to buy something, and means it."
           </Soundbite>
           <Soundbite>
             "A magpie collects everything that shines and remembers where she put it. That's a
@@ -319,7 +321,7 @@ export default function PressPage() {
 
         <Section title="Contact">
           <P>
-            <Strong>Press enquiries</Strong> — interview requests, background calls, embargoed
+            <Strong>Press enquiries</Strong>: interview requests, background calls, embargoed
             access, screenshots, demo of the app: <br />
             <a
               href={`mailto:${PRESS_EMAIL}?subject=Press%20enquiry%20%E2%80%94%20Margot`}
@@ -329,10 +331,10 @@ export default function PressPage() {
             </a>
           </P>
           <P>
-            <Strong>Time zone</Strong> — Paris (CET/CEST). Most replies within a working day.
+            <Strong>Time zone</Strong>: Paris (CET/CEST). Most replies within a working day.
           </P>
           <P>
-            <Strong>For everything else</Strong> — the blog, the comparison pages, the partner
+            <Strong>For everything else</Strong>: the blog, the comparison pages, the partner
             page and the privacy policy live at{" "}
             <Link href="/" className="text-ink underline decoration-peach underline-offset-4">
               margotwardrobe.com
@@ -362,7 +364,7 @@ function Section({ title, children }: { title?: string; children: React.ReactNod
   return (
     <section className="mb-10">
       {title && (
-        <h2 className="font-display font-normal text-ink opsz-96 text-[clamp(22px,2.4vw,28px)] leading-[1.2] tracking-tight4 mt-10 mb-4 [text-wrap:balance]">
+        <h2 className="font-display font-normal text-ink text-[clamp(22px,2.4vw,28px)] leading-[1.2] tracking-tight4 mt-10 mb-4 [text-wrap:balance]">
           {title}
         </h2>
       )}
@@ -426,10 +428,10 @@ function AssetCard({
     >
       <div className="flex items-center justify-center h-24">{children}</div>
       <div>
-        <div className="font-sans text-[11px] font-semibold tracking-wider2 uppercase text-peach mb-1">
+        <div className="font-sans text-[12px] font-medium text-ink3 mb-1">
           Download
         </div>
-        <div className="font-display font-normal text-ink opsz-96 text-[18px] leading-[1.2] tracking-tight4">
+        <div className="font-display font-normal text-ink text-[18px] leading-[1.2] tracking-tight4">
           {title}
         </div>
         <div className="mt-1 font-sans text-[13px] text-ink2 leading-[1.45] tracking-tight7 [text-wrap:pretty]">

@@ -2,11 +2,12 @@ import Image from "next/image";
 import Link from "next/link";
 import { HOME, type HomeLocale } from "@/lib/home";
 import { APP_STORE_URL } from "@/lib/launch";
-import { DOWNLOADS, formatStat, type LiveStats } from "@/lib/stats";
+import { DOWNLOADS, formatCount, formatStat, type LiveStats } from "@/lib/stats";
 import { AppScreen } from "./AppScreen";
 import { BeforeAfter } from "./BeforeAfter";
 import { ExplainerVideo } from "./ExplainerVideo";
 import { Header } from "./Header";
+import { Icon } from "./Icon";
 import { Footer } from "./Footer";
 import { StoreLinks } from "./StoreLinks";
 import styles from "./Landing.module.css";
@@ -29,7 +30,8 @@ export function LandingBody({ lang, liveStats }: { lang: HomeLocale; liveStats?:
         </div>
       </section>
       {liveStats && <div className={styles.proof}>
-        <dl>{[DOWNLOADS, liveStats.garments, liveStats.outfits].map((value, i) => <div key={t.stats[i]}><dt>{t.stats[i]}</dt><dd>{formatStat(value, lang)}</dd></div>)}</dl>
+        <dl>{[DOWNLOADS, liveStats.garments, liveStats.outfits].map((value, i) => <div key={t.stats[i]}><dt>{t.stats[i]}</dt><dd>{i === 0 ? formatCount(value, lang) : formatStat(value, lang)}</dd></div>)}</dl>
+        <p className={styles.rank}>{t.rank}</p>
         <p>{t.statsNote}</p>
       </div>}
       <section id="comment-ca-marche" className={styles.stepsSection} aria-labelledby="steps-title">
@@ -65,12 +67,12 @@ export function LandingBody({ lang, liveStats }: { lang: HomeLocale; liveStats?:
           <div className={styles.offerGrid}>
             <article>
               <h3>{t.offerFree}</h3>
-              <ul>{t.offerFreeItems.map((item) => <li key={item}>{item}</li>)}</ul>
+              <ul>{t.offerFreeItems.map((item) => <li key={item}><Icon name="Check" size={16} />{item}</li>)}</ul>
               <a href="#telecharger" className={styles.textLink}>{t.download}</a>
             </article>
             <article className={styles.offerPremium}>
               <h3>{t.offerPremium}</h3>
-              <ul>{t.offerPremiumItems.map((item) => <li key={item}>{item}</li>)}</ul>
+              <ul>{t.offerPremiumItems.map((item) => <li key={item}><Icon name="Check" size={16} />{item}</li>)}</ul>
             </article>
           </div>
           <p className={styles.offerNote}>{t.offerNote}</p>
@@ -80,7 +82,7 @@ export function LandingBody({ lang, liveStats }: { lang: HomeLocale; liveStats?:
         <div className={styles.faqGrid}>
           <div><h2 id="faq-title">{t.faqTitle}</h2><p className={styles.body}>{t.faqIntro}</p></div>
           <div>
-            {t.faq.map(({ q, a }) => <details key={q}><summary>{q}<span aria-hidden="true">+</span></summary><p>{a}</p></details>)}
+            {t.faq.map(({ q, a }) => <details key={q}><summary>{q}<Icon name="Plus" size={18} /></summary><p>{a}</p></details>)}
             <Link className={styles.privacyLink} href={lang === "fr" ? "/fr/confidentialite" : "/privacy"}>{t.privacy}</Link>
             <nav className={styles.readMore} aria-labelledby="read-more-title">
               <h3 id="read-more-title">{t.readMoreTitle}</h3>

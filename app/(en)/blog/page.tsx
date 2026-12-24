@@ -61,10 +61,10 @@ export default function BlogIndexPage() {
     <main className="bg-bg text-ink min-h-screen px-6 pt-[clamp(56px,8vw,96px)] pb-[clamp(48px,7vw,96px)]">
       <article className="max-w-[720px] mx-auto">
         <header className="mb-[clamp(40px,6vw,72px)]">
-          <h1 className="font-display font-normal text-ink opsz-144 m-0 text-[clamp(40px,5vw,64px)] leading-[1.05] tracking-tight2 [text-wrap:balance]">
+          <h1 className="font-display font-normal text-ink m-0 text-[clamp(40px,5vw,64px)] leading-[1.05] tracking-tight2 [text-wrap:balance]">
             The magpie&apos;s <em>notes</em>.
           </h1>
-          <p className="mt-5 font-display italic text-ink3 opsz-96 text-[clamp(16px,1.7vw,19px)] leading-[1.45] tracking-tight5 max-w-[560px] [text-wrap:pretty]">
+          <p className="mt-5 font-display italic text-ink3 text-[clamp(16px,1.7vw,19px)] leading-[1.45] tracking-tight5 max-w-[560px] [text-wrap:pretty]">
             {INDEX_LEAD}
           </p>
         </header>
@@ -79,15 +79,15 @@ export default function BlogIndexPage() {
                 href={`/blog/${p.frontmatter.slug}`}
                 className="block no-underline group"
               >
-                <div className="flex items-center gap-3 font-sans text-[11px] font-semibold tracking-wider2 uppercase text-ink3 mb-2">
+                <div className="flex items-center gap-3 font-sans text-[12px] font-medium text-ink3 mb-2">
                   <span>{formatPostDate(p.frontmatter.date)}</span>
                   <span aria-hidden="true">·</span>
                   <span>{p.frontmatter.readingTime} min read</span>
                 </div>
-                <h2 className="font-display font-normal text-ink opsz-96 m-0 text-[clamp(24px,3vw,32px)] leading-[1.15] tracking-tight4 [text-wrap:balance] group-hover:text-peach transition-colors">
+                <h2 className="font-display font-normal text-ink m-0 text-[clamp(24px,3vw,32px)] leading-[1.15] tracking-tight4 [text-wrap:balance] group-hover:text-peach transition-colors">
                   {p.frontmatter.title}
                 </h2>
-                <p className="mt-3 font-display italic text-ink2 opsz-96 text-[clamp(15px,1.7vw,18px)] leading-[1.45] tracking-tight5 [text-wrap:pretty] m-0">
+                <p className="mt-3 font-display italic text-ink2 text-[clamp(15px,1.7vw,18px)] leading-[1.45] tracking-tight5 [text-wrap:pretty] m-0">
                   {p.frontmatter.excerpt}
                 </p>
               </Link>

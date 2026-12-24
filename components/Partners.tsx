@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { Icon } from "@/components/Icon";
 
 // Page destinee aux annonceurs et aux reseaux d'affiliation (Awin, Kwanko,
 // Tradedoubler). Elle repond a une seule question, celle que pose un
@@ -15,7 +16,7 @@ type Lang = "EN" | "FR";
 
 const COPY = {
   EN: {
-    back: "← Back to Margot",
+    back: "Back to Margot",
     eyebrow: "For brands and affiliate networks",
     h1: ["Where your products ", "appear", "."],
     lede:
@@ -80,7 +81,7 @@ const COPY = {
       "Status, kept honest: Margot already recommends real products to users today. The affiliate catalogue is being connected now, advertiser by advertiser, which is why you are reading this page.",
   },
   FR: {
-    back: "← Retour à Margot",
+    back: "Retour à Margot",
     eyebrow: "Pour les marques et les réseaux d'affiliation",
     h1: ["Où vos produits ", "apparaissent", "."],
     lede:
@@ -155,21 +156,22 @@ export function Partners({ lang = "EN" }: { lang?: Lang }) {
       <article className="max-w-[760px] mx-auto">
         <Link
           href={home}
-          className="font-sans text-[12px] font-medium tracking-tight7 text-ink3 hover:text-ink no-underline"
+          className="inline-flex items-center gap-1.5 font-sans text-[12px] font-medium text-ink3 hover:text-ink no-underline"
         >
+          <Icon name="ArrowLeft" size={14} />
           {c.back}
         </Link>
 
         <header className="mt-8 mb-12">
-          <div className="font-sans text-[11px] font-semibold tracking-wider2 uppercase text-peach mb-4">
+          <div className="font-sans text-[12px] font-medium text-ink3 mb-4">
             {c.eyebrow}
           </div>
-          <h1 className="font-display font-normal text-ink opsz-144 m-0 text-[clamp(40px,5.5vw,68px)] leading-[1.02] tracking-tight2 [text-wrap:balance]">
+          <h1 className="font-display font-normal text-ink m-0 text-[clamp(40px,5.5vw,68px)] leading-[1.02] tracking-tight2 [text-wrap:balance]">
             {c.h1[0]}
             <em>{c.h1[1]}</em>
             {c.h1[2]}
           </h1>
-          <p className="mt-5 font-display italic text-ink3 opsz-96 text-[clamp(16px,1.7vw,19px)] leading-[1.45] tracking-tight5 max-w-[620px] [text-wrap:pretty]">
+          <p className="mt-5 font-display italic text-ink3 text-[clamp(16px,1.7vw,19px)] leading-[1.45] tracking-tight5 max-w-[620px] [text-wrap:pretty]">
             {c.lede}
           </p>
         </header>
@@ -200,7 +202,7 @@ export function Partners({ lang = "EN" }: { lang?: Lang }) {
           <P>{c.s3.note}</P>
 
           <div className="mt-6 rounded-[22px] border border-warm2 bg-surface p-5 sm:p-6 shadow-[0_24px_60px_-42px_rgba(45,58,51,0.55)]">
-            <div className="font-sans text-[10px] font-semibold tracking-wider2 uppercase text-peach">
+            <div className="font-sans text-[12px] font-semibold text-peach">
               {c.s3.card.gap}
             </div>
 
@@ -209,16 +211,16 @@ export function Partners({ lang = "EN" }: { lang?: Lang }) {
                 className="aspect-[3/4] rounded-[14px] border border-warm2 bg-warm flex items-center justify-center"
                 aria-hidden="true"
               >
-                <span className="font-sans text-[9px] tracking-wider2 uppercase text-ink4 text-center px-2">
+                <span className="font-sans text-[12px] text-ink4 text-center px-2">
                   {lang === "FR" ? "Photo de votre flux" : "Photo from your feed"}
                 </span>
               </div>
 
               <div className="min-w-0">
-                <div className="font-sans text-[10px] font-semibold tracking-wider2 uppercase text-ink3">
+                <div className="font-sans text-[12px] font-semibold text-ink3">
                   {c.s3.card.brand}
                 </div>
-                <div className="mt-1.5 font-display text-[19px] leading-[1.25] text-ink opsz-96 tracking-tight5">
+                <div className="mt-1.5 font-display text-[19px] leading-[1.25] text-ink tracking-tight5">
                   {c.s3.card.name}
                 </div>
                 <div className="mt-2 font-sans text-[15px] font-semibold text-ink tracking-tight6">
@@ -230,7 +232,7 @@ export function Partners({ lang = "EN" }: { lang?: Lang }) {
               </div>
             </div>
 
-            <p className="mt-5 mb-0 font-display italic text-[14px] leading-[1.5] text-ink2 opsz-96 tracking-tight6">
+            <p className="mt-5 mb-0 font-display italic text-[14px] leading-[1.5] text-ink2 tracking-tight6">
               {c.s3.card.why}
             </p>
             <p className="mt-3 mb-0 font-sans text-[11px] leading-[1.5] text-ink3 tracking-tight7">
@@ -254,7 +256,7 @@ export function Partners({ lang = "EN" }: { lang?: Lang }) {
           <ul className="list-none p-0 m-0 flex flex-col gap-3">
             {c.s5.yes.map((line) => (
               <li key={line} className="grid grid-cols-[auto_1fr] gap-3 items-start">
-                <span className="mt-[9px] h-1.5 w-1.5 shrink-0 rounded-full bg-sage" aria-hidden="true" />
+                <span className="mt-[4px] text-peach"><Icon name="Check" size={16} /></span>
                 <span className="font-sans text-[15px] leading-[1.6] text-ink2 tracking-tight7">{line}</span>
               </li>
             ))}
@@ -262,7 +264,7 @@ export function Partners({ lang = "EN" }: { lang?: Lang }) {
           <ul className="list-none p-0 mt-5 mb-0 flex flex-col gap-3">
             {c.s5.no.map((line) => (
               <li key={line} className="grid grid-cols-[auto_1fr] gap-3 items-start">
-                <span className="mt-[9px] h-1.5 w-1.5 shrink-0 rounded-full bg-peach" aria-hidden="true" />
+                <span className="mt-[4px] text-ink3"><Icon name="X" size={16} /></span>
                 <span className="font-sans text-[15px] leading-[1.6] text-ink2 tracking-tight7">{line}</span>
               </li>
             ))}
@@ -292,7 +294,7 @@ export function Partners({ lang = "EN" }: { lang?: Lang }) {
 function Section({ title, children }: { title: string; children: React.ReactNode }) {
   return (
     <section className="mt-12">
-      <h2 className="font-display font-normal text-ink opsz-96 m-0 mb-5 text-[clamp(24px,3vw,32px)] leading-[1.15] tracking-tight4">
+      <h2 className="font-display font-normal text-ink m-0 mb-5 text-[clamp(24px,3vw,32px)] leading-[1.15] tracking-tight4">
         {title}
       </h2>
       {children}

@@ -35,6 +35,8 @@ export type HomeCopy = {
   download: string;
   free: string;
   stats: readonly [string, string, string];
+  /** Past App Store ranking, stated in the past tense. */
+  rank: string;
   statsNote: string;
   stepsTitle: string;
   video: HomeVideo;
@@ -63,7 +65,7 @@ const count = (n: number, word: string) => `${n} ${word}${n > 1 ? "s" : ""}`;
 
 export const HOME: Record<HomeLocale, HomeCopy> = {
   fr: {
-    title: "Margot — Application dressing et idées de tenues du jour",
+    title: "Margot · Application dressing et idées de tenues du jour",
     description: "Redécouvre ton dressing avec Margot : des idées de tenues à partir de tes vêtements, adaptées à ta journée. À télécharger sur iPhone et Android.",
     schemaDescription: "Margot est une application de dressing et une styliste personnelle assistée par l’IA. Tu ajoutes tes vêtements et elle propose des idées de tenues à partir de ce que tu possèdes, en tenant compte de la météo (et, avec Premium, de l’occasion). Tu peux enregistrer tes looks et suivre ce que tu portes.",
     category: "Application dressing · Ta styliste personnelle",
@@ -85,6 +87,7 @@ export const HOME: Record<HomeLocale, HomeCopy> = {
     download: "Télécharger Margot",
     free: "Gratuite à télécharger. Premium en option.",
     stats: ["téléchargements", "vêtements ajoutés", "tenues composées"],
+    rank: "A été n° 2 en Style de vie sur l’App Store en France.",
     statsNote: "Téléchargements cumulés sur iPhone et Android. Vêtements et tenues : compteurs de l’application.",
     stepsTitle: "Un petit début. Plein de possibilités.",
     video: {
@@ -147,7 +150,7 @@ export const HOME: Record<HomeLocale, HomeCopy> = {
     qr: "Scanne pour télécharger sur iPhone",
   },
   en: {
-    title: "Margot — Wardrobe App & Daily Outfit Planner",
+    title: "Margot · Wardrobe app and daily outfit planner",
     description: "Rediscover your wardrobe with Margot. Get outfit ideas from clothes you already own, made for the day ahead. Download on iPhone and Android.",
     schemaDescription: "Margot is a wardrobe app and an AI-assisted personal stylist. Add your clothes and get outfit ideas from what you already own, with the weather in mind (and your chosen occasion with Premium). You can save looks and keep track of what you wear.",
     category: "Wardrobe app · Your personal stylist",
@@ -169,6 +172,7 @@ export const HOME: Record<HomeLocale, HomeCopy> = {
     download: "Download Margot",
     free: "Free to download. Optional Premium subscription.",
     stats: ["downloads", "pieces added", "outfits composed"],
+    rank: "Was No. 2 in Lifestyle on the App Store in France.",
     statsNote: "Total downloads on iPhone and Android. Pieces and outfits: the app’s counters.",
     stepsTitle: "Start small. Find a lot to wear.",
     video: {

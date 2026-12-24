@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { headers } from "next/headers";
 import { PostHogProvider } from "@/components/PostHogProvider";
 import { ConversionTracker } from "@/components/analytics/ConversionTracker";
-import { fraunces, montserrat } from "@/lib/fonts";
+import { adamina, geist } from "@/lib/fonts";
 import { pickInviteLocale } from "@/lib/socialInvite";
 import "@/app/globals.css";
 
@@ -34,7 +34,7 @@ export const metadata: Metadata = {
 export default async function InviteRootLayout({ children }: { children: React.ReactNode }) {
   const lang = pickInviteLocale((await headers()).get("accept-language"));
   return (
-    <html lang={lang} className={`${fraunces.variable} ${montserrat.variable}`}>
+    <html lang={lang} className={`${adamina.variable} ${geist.variable}`}>
       <body className="font-sans bg-bg text-ink">
         <PostHogProvider disableFlags>
           <ConversionTracker ga={false} />

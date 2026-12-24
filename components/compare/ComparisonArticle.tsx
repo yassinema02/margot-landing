@@ -125,8 +125,8 @@ export function ComparisonArticle({
     <main className="bg-bg text-ink min-h-screen px-6 py-[clamp(48px,7vw,96px)]">
       <article className="max-w-[760px] mx-auto">
         <header className="mb-10">
-          <div className="font-sans text-[11px] font-semibold tracking-wider2 uppercase text-peach mb-4">{h.eyebrow}</div>
-          <h1 className="font-display font-normal text-ink opsz-144 m-0 text-[clamp(36px,5vw,60px)] leading-[1.05] tracking-tight2 [text-wrap:balance]">
+          <div className="font-sans text-[12px] font-medium text-ink3 mb-4">{h.eyebrow}</div>
+          <h1 className="font-display font-normal text-ink m-0 text-[clamp(36px,5vw,60px)] leading-[1.05] tracking-tight2 [text-wrap:balance]">
             {t.h1}
           </h1>
           <p className="mt-6 font-sans text-[17px] leading-[1.6] text-ink2 tracking-tight7 max-w-[640px] [text-wrap:pretty]">{t.lede}</p>
@@ -134,7 +134,7 @@ export function ComparisonArticle({
         </header>
 
         <div className="rounded-3xl border border-warm2 bg-surface px-[clamp(20px,3vw,32px)] py-[clamp(20px,3vw,28px)]">
-          <div className="font-sans text-[11px] font-semibold tracking-wider2 uppercase text-peach mb-3">{h.inShort}</div>
+          <div className="font-sans text-[12px] font-medium text-ink3 mb-3">{h.inShort}</div>
           <p className="font-sans text-[16px] leading-[1.65] text-ink2 tracking-tight7 m-0 [text-wrap:pretty]">
             <Strong>{h.bottomLine}</Strong> {t.bottomLine}
           </p>
@@ -220,7 +220,7 @@ export function ComparisonArticle({
         <RelatedLinks title={h.related} links={related} />
 
         <aside className="mt-16 rounded-3xl border border-warm2 bg-surface px-[clamp(24px,4vw,40px)] py-[clamp(28px,4vw,40px)] flex flex-col items-center text-center gap-5">
-          <p className="font-display italic text-ink opsz-96 text-[clamp(18px,2vw,22px)] leading-[1.4] tracking-tight5 max-w-[460px] m-0 [text-wrap:pretty]">{h.cta}</p>
+          <p className="font-display italic text-ink text-[clamp(18px,2vw,22px)] leading-[1.4] tracking-tight5 max-w-[460px] m-0 [text-wrap:pretty]">{h.cta}</p>
           <StoreLinks lang={lang} placement={`vs-${c.slug}`} />
         </aside>
 

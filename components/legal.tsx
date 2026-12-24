@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { Icon } from "@/components/Icon";
 
 // Shared typography for legal pages (/privacy, /terms, /mentions-legales and
 // their French counterparts). Extracted from app/privacy/page.tsx so every
@@ -8,7 +9,7 @@ export function Section({ title, children }: { title?: string; children: React.R
   return (
     <section className="mb-10">
       {title && (
-        <h2 className="font-display font-normal text-ink opsz-96 text-[clamp(20px,2.2vw,26px)] leading-[1.2] tracking-tight4 mt-10 mb-4">
+        <h2 className="font-display font-normal text-ink text-[clamp(20px,2.2vw,26px)] leading-[1.2] tracking-tight4 mt-10 mb-4">
           {title}
         </h2>
       )}
@@ -20,7 +21,7 @@ export function Section({ title, children }: { title?: string; children: React.R
 export function Sub({ title, children }: { title: string; children: React.ReactNode }) {
   return (
     <div className="mt-5 mb-3">
-      <h3 className="font-display italic text-ink2 opsz-96 text-[16px] leading-[1.3] tracking-tight5 mb-2">
+      <h3 className="font-display italic text-ink2 text-[16px] leading-[1.3] tracking-tight5 mb-2">
         {title}
       </h3>
       {children}
@@ -60,7 +61,7 @@ export function Hr() {
 
 export function Th({ children }: { children: React.ReactNode }) {
   return (
-    <th className="py-3 pr-4 font-sans text-[11px] font-semibold tracking-wider2 uppercase text-ink3">
+    <th className="py-3 pr-4 font-sans text-[12px] font-medium text-ink3">
       {children}
     </th>
   );
@@ -85,8 +86,9 @@ export function BackLink({ href, label }: { href: string; label: string }) {
   return (
     <Link
       href={href}
-      className="font-sans text-[12px] font-medium tracking-tight7 text-ink3 hover:text-ink no-underline"
+      className="inline-flex items-center gap-1.5 font-sans text-[12px] font-medium text-ink3 hover:text-ink no-underline"
     >
+      <Icon name="ArrowLeft" size={14} />
       {label}
     </Link>
   );

@@ -6,6 +6,7 @@ import { trackGA } from "@/lib/analytics";
 import { MargotMark } from "@/components/MargotMark";
 import { MargotIcon } from "@/components/MargotIcon";
 import { MargotSVG } from "@/components/MargotSVG";
+import { Icon } from "@/components/Icon";
 import { STUDIO_READ_COPY } from "@/lib/studioRead/copy";
 import { MARGOT, onAccent, pickAccent } from "@/lib/studioRead/brand";
 import { APP_STORE_URL } from "@/lib/launch";
@@ -32,11 +33,11 @@ export function ResultCard({
     return (
       <div className="flex min-h-[420px] flex-col items-center justify-center gap-6 px-6 py-12 text-center">
         <MargotSVG state="skeptical" size={96} crop="portrait" showLegs={false} />
-        <h2 className="font-display opsz-144 mt-1 text-4xl sm:text-[46px] leading-[1.04] tracking-[-0.02em] text-ink">{result.share_card.headline}</h2>
+        <h2 className="font-display mt-1 text-4xl sm:text-[46px] leading-[1.04] tracking-[-0.02em] text-ink">{result.share_card.headline}</h2>
         <p className="font-display italic text-xl sm:text-[23px] leading-[1.25]" style={{ color: MARGOT.textMuted }}>{result.share_card.one_liner}</p>
         <p className="max-w-md text-base leading-relaxed" style={{ color: MARGOT.textBody }}>{result.why}</p>
-        <button onClick={onReset} className="mt-1.5 inline-flex h-14 items-center gap-2.5 rounded-[14px] bg-ink px-7 font-sans text-base font-semibold text-surface hover:bg-[#1F2A26] transition-colors">
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round"><path d="M3 12a9 9 0 1 0 3-6.7L3 8" /><path d="M3 3v5h5" /></svg>
+        <button onClick={onReset} className="mt-1.5 inline-flex h-14 items-center gap-2.5 rounded-full bg-ink px-7 font-sans text-base font-semibold text-surface hover:opacity-85 transition-opacity">
+          <Icon name="ArrowCounterClockwise" size={16} />
           {c.retry}
         </button>
       </div>
@@ -82,7 +83,7 @@ export function ResultCard({
 
 function Eyebrow({ children }: { children: string }) {
   return (
-    <span className="text-[10px] font-bold uppercase tracking-[0.14em]" style={{ color: MARGOT.textMuted }}>
+    <span className="text-[11px] font-bold" style={{ color: MARGOT.textMuted }}>
       {children}
     </span>
   );
@@ -90,10 +91,7 @@ function Eyebrow({ children }: { children: string }) {
 
 function LockIcon({ size = 14, color = MARGOT.textMuted }: { size?: number; color?: string }) {
   return (
-    <svg width={size} height={size} viewBox="0 0 24 24" fill="none" stroke={color} strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" style={{ flex: "0 0 auto" }}>
-      <rect x="4" y="11" width="16" height="9" rx="2" />
-      <path d="M8 11V7a4 4 0 0 1 8 0v4" />
-    </svg>
+    <Icon name="Lock" size={size} color={color} />
   );
 }
 
@@ -178,10 +176,10 @@ function LockedDossier({ result, archetype, accent, locale }: { result: StudioRe
             rel="noopener noreferrer"
             data-cta="app-store"
             onClick={() => ph?.capture("studio_read_bridge_clicked", { archetype })}
-            className="flex h-[56px] w-full items-center justify-center gap-2.5 rounded-xl bg-ink font-sans text-base font-semibold text-surface no-underline transition-colors hover:bg-[#1F2A26]"
+            className="flex h-[56px] w-full items-center justify-center gap-2.5 rounded-full bg-ink font-sans text-base font-semibold text-surface no-underline transition-opacity hover:opacity-85"
           >
             {c.installCta}
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round"><path d="M5 12h14" /><path d="M13 6l6 6-6 6" /></svg>
+            <Icon name="ArrowRight" size={18} />
           </a>
         </div>
       </section>
@@ -213,11 +211,11 @@ function MargotBadge({
     <div className="mx-auto flex w-full max-w-[360px] flex-col overflow-hidden rounded-[28px] bg-surface" style={{ boxShadow: "0 14px 40px rgba(31,42,38,0.16)" }}>
       <div className="flex min-h-[372px] flex-col gap-[18px] px-[26px] pb-[30px] pt-6" style={{ background: accent }}>
         <div className="flex items-start justify-between">
-          <span className="whitespace-nowrap text-[11px] font-semibold uppercase tracking-[0.18em]" style={{ color: t.soft }}>{eyebrow}</span>
+          <span className="whitespace-nowrap text-[11px] font-semibold" style={{ color: t.soft }}>{eyebrow}</span>
           <MargotIcon size={34} />
         </div>
         <div className="mt-auto flex flex-col gap-4">
-          <h3 className="font-display opsz-144 text-[58px] leading-[0.95] tracking-[-0.02em] text-balance" style={{ color: t.text }}>
+          <h3 className="font-display text-[58px] leading-[0.95] tracking-[-0.02em] text-balance" style={{ color: t.text }}>
             {label}<span style={{ color: t.soft }}>.</span>
           </h3>
           <p className="font-display italic text-[23px] leading-[1.22] max-w-[280px]" style={{ color: t.text }}>{margotLine}</p>
@@ -225,12 +223,12 @@ function MargotBadge({
       </div>
       <div className="flex flex-col gap-[18px] px-[26px] pb-6 pt-[22px]">
         <div className="flex flex-col gap-2.5">
-          <span className="text-[10px] font-semibold uppercase tracking-[0.16em]" style={{ color: MARGOT.textMuted }}>{paletteLabel}</span>
+          <span className="text-[11px] font-semibold" style={{ color: MARGOT.textMuted }}>{paletteLabel}</span>
           <div className="flex gap-1.5">
             {palette.slice(0, 4).map((hex, i) => (
               <div key={i} className="flex flex-1 flex-col gap-1.5">
                 <div className="h-[62px] rounded-[10px]" style={{ background: hex, boxShadow: "inset 0 0 0 1px rgba(31,42,38,0.06)" }} />
-                <span className="text-center text-[9px] font-medium tracking-[0.04em]" style={{ color: "#A7ACA6" }}>{hex}</span>
+                <span className="text-center text-[9px] font-medium tracking-[0.04em]" style={{ color: "#A8A9AC" }}>{hex}</span>
               </div>
             ))}
           </div>
@@ -238,7 +236,7 @@ function MargotBadge({
         {lean && (
           <div className="flex items-center justify-between border-t pt-4" style={{ borderColor: MARGOT.hairline }}>
             <div className="flex flex-col gap-0.5">
-              <span className="whitespace-nowrap text-[9px] font-semibold uppercase tracking-[0.14em]" style={{ color: MARGOT.textMuted }}>{leanLabel}</span>
+              <span className="whitespace-nowrap text-[11px] font-semibold" style={{ color: MARGOT.textMuted }}>{leanLabel}</span>
               <span className="text-[15px] font-semibold text-ink">{lean}</span>
             </div>
             <MargotMark fontSize={20} />
@@ -280,12 +278,12 @@ function ShareRow({ token, archetype, locale }: { token: string; archetype: stri
 
   return (
     <div className="mx-auto flex w-full max-w-[360px] gap-2.5">
-      <button onClick={onShare} className="flex h-[50px] flex-1 items-center justify-center gap-2 rounded-xl bg-ink font-sans text-[14.5px] font-semibold text-surface hover:bg-[#1F2A26] transition-colors">
-        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.1" strokeLinecap="round" strokeLinejoin="round"><path d="M4 12v7a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-7" /><path d="M12 16V3" /><path d="M7 8l5-5 5 5" /></svg>
+      <button onClick={onShare} className="flex h-[50px] flex-1 items-center justify-center gap-2 rounded-full bg-ink font-sans text-[14.5px] font-semibold text-surface hover:opacity-85 transition-opacity">
+        <Icon name="Export" size={16} />
         {c.shareBtn}
       </button>
-      <button onClick={() => { fire(); onCopy(); }} className="flex h-[50px] flex-none items-center justify-center gap-2 rounded-xl border bg-white px-[18px] font-sans text-[14.5px] font-semibold text-ink hover:bg-surface transition-colors" style={{ borderColor: MARGOT.borderStrong }}>
-        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.1" strokeLinecap="round" strokeLinejoin="round"><path d="M10 13a5 5 0 0 0 7 0l3-3a5 5 0 0 0-7-7l-1 1" /><path d="M14 11a5 5 0 0 0-7 0l-3 3a5 5 0 0 0 7 7l1-1" /></svg>
+      <button onClick={() => { fire(); onCopy(); }} className="flex h-[50px] flex-none items-center justify-center gap-2 rounded-full bg-surface px-[18px] font-sans text-[14.5px] font-semibold text-ink hover:bg-ink5 transition-colors">
+        <Icon name="LinkSimple" size={16} />
         {copied ? c.copied : c.copyBtn}
       </button>
     </div>
@@ -350,7 +348,7 @@ function EmailCard({ token, archetype, locale }: { token: string | null; archety
           className="h-12 min-w-0 flex-1 rounded-xl border bg-white px-4 font-sans text-[14.5px] text-ink outline-none focus:border-ink"
           style={{ borderColor: MARGOT.borderStrong }}
         />
-        <button type="submit" disabled={pending} className="h-12 flex-none rounded-xl bg-ink px-5 font-sans text-[14.5px] font-semibold text-surface hover:bg-[#1F2A26] transition-colors disabled:opacity-60">
+        <button type="submit" disabled={pending} className="h-12 flex-none rounded-full bg-ink px-5 font-sans text-[14.5px] font-semibold text-surface hover:opacity-85 transition-opacity disabled:opacity-60">
           {pending ? c.emailSending : c.emailBtn}
         </button>
       </div>

@@ -4,7 +4,7 @@
 export function Section({ title, id, children }: { title: string; id?: string; children: React.ReactNode }) {
   return (
     <section className="mb-10" id={id}>
-      <h2 className="font-display font-normal text-ink opsz-96 text-[clamp(22px,2.4vw,28px)] leading-[1.2] tracking-tight4 mt-12 mb-4 [text-wrap:balance]">
+      <h2 className="font-display font-normal text-ink text-[clamp(22px,2.4vw,28px)] leading-[1.2] tracking-tight4 mt-12 mb-4 [text-wrap:balance]">
         {title}
       </h2>
       {children}
@@ -14,7 +14,7 @@ export function Section({ title, id, children }: { title: string; id?: string; c
 
 export function H3({ children, id }: { children: React.ReactNode; id?: string }) {
   return (
-    <h3 id={id} className="font-display font-normal text-ink opsz-96 text-[clamp(19px,2vw,22px)] leading-[1.25] tracking-tight4 mt-8 mb-3 [text-wrap:balance]">
+    <h3 id={id} className="font-display font-normal text-ink text-[clamp(19px,2vw,22px)] leading-[1.25] tracking-tight4 mt-8 mb-3 [text-wrap:balance]">
       {children}
     </h3>
   );
@@ -48,7 +48,7 @@ export function Table({ head, rows }: { head: string[]; rows: string[][] }) {
         <thead>
           <tr className="border-b border-warm2">
             {head.map((cell) => (
-              <th key={cell} scope="col" className="py-3 pr-4 font-sans text-[11px] font-semibold tracking-wider2 uppercase text-ink3 align-bottom">
+              <th key={cell} scope="col" className="py-3 pr-4 font-sans text-[12px] font-medium text-ink3 align-bottom">
                 {cell}
               </th>
             ))}

@@ -1,30 +1,23 @@
-import { Fraunces, Montserrat } from "next/font/google";
+import { Adamina, Geist } from "next/font/google";
 
-// next/font must be called at module scope; both root layouts (EN and FR
-// route groups) share these instances so the CSS variables stay identical.
+// next/font must be called at module scope; every root layout shares these
+// instances so the CSS variables stay identical.
+//
+// Same faces as the app (apps/mobile/theme/tokens.ts): Adamina for titles,
+// Geist for everything else. Adamina has a single upright weight, so titles are
+// never italic (globals.css turns off synthetic italics on the display face).
 
-export const fraunces = Fraunces({
+export const adamina = Adamina({
   subsets: ["latin"],
-  style: ["normal", "italic"],
-  // Drop the SOFT axis to shrink the variable woff2 — opsz stays because it's
-  // what makes Fraunces look right at 100px+ display sizes. SOFT only softens
-  // corners slightly; not worth the LCP cost on the hero H1.
-  axes: ["opsz"],
+  weight: "400",
   display: "swap",
-  variable: "--font-fraunces",
+  variable: "--font-display",
 });
 
-// Montserrat remplace Inter Tight (fondateur 2026-08-24). Géométrique et plus
-// large qu'Inter Tight — les tokens tracking-tight* de tailwind.config.ts
-// compensent déjà, mais garder un œil sur les boutons étroits en mobile.
-// Normal style only: Montserrat italic was a fourth preloaded woff2 (~35 KiB)
-// on every page for a few legal captions. Emphasis in articles uses Fraunces
-// italic (components/blog/MdxComponents.tsx); those captions now get the
-// browser's synthesized oblique.
-export const montserrat = Montserrat({
+// The app uses 400 and 500 only; <strong> is set to 500 in globals.css.
+export const geist = Geist({
   subsets: ["latin"],
-  style: ["normal"],
-  weight: ["400", "500", "600", "700"],
+  weight: ["400", "500"],
   display: "swap",
-  variable: "--font-montserrat",
+  variable: "--font-sans",
 });

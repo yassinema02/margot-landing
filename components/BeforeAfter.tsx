@@ -3,6 +3,7 @@
 import Image from "next/image";
 import { useEffect, useId, useRef, useState, type CSSProperties, type PointerEvent } from "react";
 import type { HomeComparison } from "@/lib/home";
+import { Icon } from "./Icon";
 import styles from "./Landing.module.css";
 
 const DIR = "/editorial/avant-apres";
@@ -150,7 +151,7 @@ export function BeforeAfter({ copy }: { copy: HomeComparison }) {
       />
       <div className={styles.compareDivider} aria-hidden="true">
         <span className={styles.compareHandle} data-touched={touched || undefined}>
-          <svg width="30" height="20" viewBox="0 0 28 18" fill="none"><path d="m9 4-5 5 5 5M19 4l5 5-5 5" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" /></svg>
+          <Icon name="ArrowsHorizontal" size={28} />
         </span>
         {!touched && <span className={styles.compareHint}>{copy.hint}</span>}
       </div>

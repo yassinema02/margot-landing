@@ -24,7 +24,7 @@ export function AppStoreBadge({
       rel="noopener noreferrer"
       aria-label={c.aria}
       data-cta="app-store"
-      className={`group inline-flex items-center gap-2.5 rounded-xl bg-ink text-surface no-underline hover:opacity-90 transition-opacity ${
+      className={`group inline-flex items-center gap-2.5 rounded-full bg-ink text-white no-underline hover:opacity-90 transition-opacity ${
         lg ? "px-5 py-3" : "px-3.5 py-2"
       }`}
     >
